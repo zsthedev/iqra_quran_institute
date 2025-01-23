@@ -22,7 +22,6 @@ const Courses = () => {
           trigger: coursesRef.current,
           start: "top 80%",
           end: "bottom 20%",
-          scrub: true,
           markers: false, // Enable for debugging
         },
       });
@@ -30,7 +29,7 @@ const Courses = () => {
   }, []);
 
   return (
-    <section className="py-3 px-5">
+    <section id="courses-section" className="py-3 px-5">
       <div className="heading text-center mt-[16px]">
         <h2 className="text-4xl font-bold mb-3">Courses</h2>
         <p className="text-sm lg:text-base">
@@ -47,27 +46,57 @@ const Courses = () => {
       >
         <Course
           image={"/about_image.jpg"}
-          title="Beginner's Course"
+          title="Learn Noorani Qaida"
           category="Beginner"
-          description="This course is ideal for beginners who are just starting their journey with the Quran."
+          description="The Noorani Qaida course is designed for kids starting to learn the Quran, teaching basic Quran reading and fundamental rules."
         />
         <Course
           image={"/about_image.jpg"}
-          title="Intermediate Course"
+          title="Onlie Quran Reading"
           category="Intermediate"
-          description="This course is perfect for students who have basic knowledge and want to deepen their understanding."
+          description="Students can learn Quran reading with tajweed online from trained tutors, using a structured, step-by-step approach at home."
         />
         <Course
           image={"/about_image.jpg"}
-          title="Advanced Course"
+          title="Learn Quran with Tajweed"
           category="Advanced"
-          description="This course is tailored for advanced learners aiming to master Quranic studies."
+          description="The Quran Reading course is for Muslims of all ages who want to learn to read the Quran with proper Tajweed through structured online lessons."
         />
         <Course
           image={"/about_image.jpg"}
-          title="Tajweed Course"
+          title="Complete Quran Memorization"
           category="Specialized"
-          description="Learn the rules of Tajweed and improve your recitation skills with this specialized course."
+          description="Our experienced Quran tutors use simple, effective techniques to help students, including school children, memorize the Quran online. Join this course to memorize the full Quran or specific Surahs."
+        />
+        <Course
+          image={"/about_image.jpg"}
+          title="Quran Translation And Tafseer"
+          category="Specialized"
+          description="Explore Tafseer, Quran translation, Hadiths, grammar, and word meanings in this online course. Gain a clear and deep understanding of ALLAH's commands."
+        />
+        <Course
+          image={"/about_image.jpg"}
+          title="Basic Islamic Knowledge"
+          category="Specialized"
+          description="Eonlinequran offers a course for children to learn hadith, supplications, and Kalams, helping them align their daily routines with Islamic values."
+        />
+        <Course
+          image={"/about_image.jpg"}
+          title="Quran classes for kids & Sisters"
+          category="Specialized"
+          description="Our program provides flexible classes for children and sisters, taught by qualified male and female instructors to meet their individual learning needs."
+        />{" "}
+        <Course
+          image={"/about_image.jpg"}
+          title="Learn Arabic Online"
+          category="Specialized"
+          description="Becoming a member of E Online Quran makes it effortless to learn Arabic online. Our online Arabic lessons are specifically crafted to help learners comprehend the translation of the Holy Quran, ensuring that everyone can learn and benefit."
+        />{" "}
+        <Course
+          image={"/about_image.jpg"}
+          title="Learn prayer (Salah)"
+          category="Specialized"
+          description="Our course is tailored to teach children and new Muslims how to perform Salah and recite the words of Allah in Arabic, in a straightforward and time-efficient manner. It is designed with simplicity in mind to make learning these important aspects of Islam easy and accessible."
         />
       </div>
     </section>

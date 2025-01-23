@@ -1,8 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "export",
-  trailingSlash: true,
+  // output: "export",
+  // trailingSlash: true,
   images: {
     domains: ["https://placehold.co"], // Add the hostname here
   },

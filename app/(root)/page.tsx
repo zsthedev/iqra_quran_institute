@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import React from "react";
+import React, { useRef } from "react";
 import Works from "../components/Works";
 import AboutUs from "../components/AboutUs";
 import Courses from "../components/Courses";
@@ -9,10 +9,11 @@ import Packages from "../components/Packages";
 import Contact from "../components/Contact";
 
 const page = () => {
+
   return (
     <>
-      <section className="w-full md:h-screen bg-foreground text-background px-5 py-3 flex flex-col">
-        <div className="heading flex w-full flex-col text-center gap-[16px]">
+      <section id="home-section" className="w-full md:h-screen bg-foreground text-background px-5 py-3 flex flex-col">
+        <div className="heading flex w-full flex-col text-center gap-[16px] mt-[72px]">
           <h1
             id="hero-header"
             className="text-3xl mt-[16px] md:text-5xl font-melodrama text-center font-[500]"
@@ -28,12 +29,12 @@ const page = () => {
           </p>
 
           <div className="actions">
-            <Link href={""} className="primary_btn mr-[8px]">
+            <Link href={"#contact-section"} className="primary_btn mr-[8px]">
               Free Trial
             </Link>
             <Link
-              href={""}
-              className="primary_btn border border-background !bg-foreground !text-background !w-fit"
+              href={"#courses-section"}
+              className="primary_btn border border-background !bg-foreground !text-background !w-fit hover:!text-foreground hover:!border-none"
             >
               View Courses
             </Link>
@@ -53,7 +54,7 @@ const page = () => {
         </div>
       </section>
       <Works />
-      <AboutUs />
+      <AboutUs/>
       <Courses />
       <Testimonials />
       <Packages />

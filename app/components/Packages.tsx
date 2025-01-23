@@ -3,7 +3,7 @@ import Package from "./Package";
 
 const Packages = () => {
   return (
-    <section className="w-full px-5 py-3">
+    <section id="packages-section" className="w-full px-5 py-3">
       <div className="heading flex flex-col gap-[8px]">
         <h2>Our Packages</h2>
         <p>
@@ -19,40 +19,85 @@ const Packages = () => {
           id={"1"}
           price={50}
           label="Plan A"
-          description="2 Classes per Week"
-          features={["$30 USA & Others", "£20 UK", "€25 Europe"]}
+          description=""
+          features={[
+            "08 Classes Per Month",
+            "02 Classes Per Week",
+            "30 Minutes Per Class",
+            "$ 30 USD",
+            "£ 25 GBP",
+            "$ 45 CAD",
+            "€ 30 EUR",
+            "$ 50 AUD",
+          ]}
         />
 
         <Package
           id={"1"}
           price={100}
           label="PLAN B"
-          description="3 Classes per Week"
-          features={["$45 USA & Others", "£30 UK", "€45 Europe"]}
+          description=""
+          features={[
+            "12 Classes Per Month",
+            "03 Classes Per Week",
+            "30 Minutes Per Class",
+            "$ 45 USD",
+            "£ 36 GBP",
+            "$ 65 CAD",
+            "€ 45 EUR",
+            "$ 70 AUD",
+          ]}
         />
 
         <Package
           id={"1"}
           price={150}
           label="PLAN C"
-          description="4 Classes per Week"
-          features={["$60 USA & Others", "£40 UK", "€50 Europe"]}
+          description=""
+          features={[
+            "16 Classes Per Month",
+            "04 Classes Per Week",
+            "30 Minutes Per Class",
+            "$ 60 USD",
+            "£ 50 GBP",
+            "$ 85 CAD",
+            "€ 60 EUR",
+            "$ 95 AUD",
+          ]}
         />
 
         <Package
           id={"1"}
           price={150}
           label="PLAN D"
-          description="5 Classes per Week"
-          features={["$75 USA & Others", "£50 UK", "€60 Europe"]}
+          description=""
+          features={[
+            "20 Classes Per Month",
+            "05 Classes Per Week",
+            "30 Minutes Per Class",
+            "$ 75 USD",
+            "£ 60 GBP",
+            "$ 105 CAD",
+            "€ 72 EUR",
+            "$ 120 AUD",
+          ]}
         />
 
         <Package
           id={"1"}
           price={150}
           label="PLAN E"
-          description="6 Classes per Week"
-          features={["$85 USA & Others", "£60 UK", "€70 Europe"]}
+          description=""
+          features={[
+            "20 Classes Per Month",
+            "05 Classes Per Week",
+            "1 Hour Per Class",
+            "$ 85 USD",
+            "£ 70 GBP",
+            "$ 122 CAD",
+            "€ 80 EUR",
+            "$ 135 AUD",
+          ]}
         />
       </div>
     </section>

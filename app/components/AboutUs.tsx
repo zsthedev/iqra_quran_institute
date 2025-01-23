@@ -43,7 +43,8 @@ const AboutUs = () => {
 
   return (
     <div
-      className="w-full min-h-screen bg-background px-5 py-3 flex items-center"
+      id="about-section"
+      className="w-full h-[80vh] bg-background px-5 py-3 flex items-center"
       ref={sectionRef}
     >
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-[16px] w-full h-full items-center">
@@ -67,9 +68,7 @@ const AboutUs = () => {
           ref={contentRef}
         >
           <div className="heading">
-            <h2 className="mb-[16px] text-4xl font-bold">
-              About Us
-            </h2>
+            <h2 className="mb-[16px] text-4xl font-bold">About Us</h2>
             <p className="text-sm lg:text-base leading-relaxed">
               Welcome to Iqran Quran Institute, a dedicated platform for
               teaching the Holy Quran online to students across the globe. Our
@@ -87,9 +86,9 @@ const AboutUs = () => {
           </div>
 
           <div className="stats w-full grid grid-cols-3 gap-[8px]">
-            <Stats number={0} label="Students" />
-            <Stats number={0} label="Teachers" />
-            <Stats number={0} label="Courses" />
+            <Stats number={2} label="Years in Experience" />
+            <Stats number={100} label="Teachers" />
+            <Stats number={300} label="Students " />
           </div>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 type packageProps = {
@@ -22,12 +23,13 @@ const Package = ({ id, label, description, features }: packageProps) => {
         ))}
       </ul>
 
-      <button
+      <Link
+        href={"#contact-section"}
         id={id}
         className="primary_btn !text-background !bg-foreground !w-full mt-[16px]"
       >
         Buy Now
-      </button>
+      </Link>
     </div>
   );
 };

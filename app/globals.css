@@ -7,6 +7,10 @@
   --foreground: #162614;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     --background: #162614;
@@ -22,7 +26,7 @@ body {
 }
 
 .primary_btn {
-  @apply w-[120px] bg-background text-foreground inline-block text-center p-[10px] transition-all ease-in rounded hover:bg-[#ffd73f];
+  @apply w-[120px] bg-background text-foreground inline-block text-center p-[10px] transition-all ease-in rounded hover:!bg-[#ffd73f];
 }
 
 h2 {

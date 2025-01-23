@@ -1,0 +1,121 @@
+import React, { useState } from "react";
+import emailjs from "@emailjs/browser";
+import toast from "react-hot-toast";
+const Contact = () => {
+  const [email, setEmail] = useState("");
+  const [name, setName] = useState("");
+  const [message, setMessage] = useState("");
+  const [loading, setLoading] = useState(false);
+
+  const templateParams = {
+    from_email: email,
+    message: `Name: ${name},
+    Message: ${message}
+    `,
+  };
+
+  const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (!email || !name || !message) {
+      return toast.error("Please enter all fields");
+    }
+    setLoading(true);
+    emailjs
+      .send("service_4gfmyh9", "template_vevvn1m", templateParams, {
+        publicKey: "cky75sfuShzEQk9CX",
+      })
+      .then(
+        () => {
+          toast.success("Message sent successfully");
+          setLoading(false);
+        },
+        (err) => {
+          toast.error(err);
+          setLoading(true);
+        }
+      );
+  };
+
+  return (
+    <section className="w-full bg-foreground text-background px-5 py-3">
+      <div className="heading mt-[16px] text-center mb-[32px] flex flex-col gap-[8px]">
+        <h2 className="!text-background">Contact Us</h2>
+        <p>
+          We’re here to assist you at every step of your journey with the Holy
+          Quran. Reach out <br /> to us with any inquiries, feedback, or
+          assistance you may need.
+        </p>
+      </div>
+      <div className="grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-[16px] mb-[32px]">
+        <div className="flex flex-col justify-center">
+          <h3 className="text-3xl">Get In Touch</h3>
+          <ul className="mt-[16px] flex flex-col gap-[16px]">
+            <li className="flex gap-[8px] items-center">
+              <div className="icon w-[48px] h-[48px] rounded-full bg-background"></div>
+              <p>+923165296678</p>
+            </li>
+
+            <li className="flex gap-[8px] items-center">
+              <div className="icon w-[48px] h-[48px] rounded-full bg-background"></div>
+              <p>+923165296678</p>
+            </li>
+
+            <li className="flex gap-[8px] items-center">
+              <div className="icon w-[48px] h-[48px] rounded-full bg-background"></div>
+              <p>+923165296678</p>
+            </li>
+          </ul>
+        </div>
+
+        <div className="flex justify-center items-center">
+          <form
+            onSubmit={sendEmail}
+            action=""
+            className="w-full bg-transparent border border-background p-[16px] flex flex-col gap-[4px] rounded-lg"
+          >
+            <label htmlFor="">
+              <span className="inline-block mb-[4px] text-sm">Name</span>
+              <input
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                type="text"
+                placeholder="Enter Your Name"
+                className="w-full p-[12px] outline-none border-none rounded-md bg-green_overlay text-background placeholder:text-yellow-100"
+              />
+            </label>
+
+            <label htmlFor="">
+              <span className="inline-block mb-[4px] text-sm">Email</span>
+              <input
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                type="email"
+                placeholder="Enter Your Email"
+                className="w-full p-[12px] outline-none border-none rounded-md bg-green_overlay text-background placeholder:text-yellow-50"
+              />
+            </label>
+
+            <label htmlFor="">
+              <span className="inline-block mb-[4px] text-sm">Message</span>
+              <textarea
+                value={message}
+                onChange={(e) => setMessage(e.target.value)}
+                placeholder="Enter Your Message"
+                className="w-full p-[12px] outline-none border-none rounded-md bg-green_overlay text-background placeholder:text-yellow-50 min-h-[120px] "
+              ></textarea>
+            </label>
+
+            <button
+              disabled={loading}
+              className="!w-full primary_btn mt-[8px] disabled:opacity-70"
+            >
+              Submit
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Contact;

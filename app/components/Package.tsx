@@ -1,0 +1,35 @@
+import React from "react";
+
+type packageProps = {
+  id: string;
+  price: number;
+  label: string;
+  description: string;
+  features: Array<string>;
+};
+const Package = ({ id, label, description, features }: packageProps) => {
+  return (
+    <div className="w-full border border-foreground rounded-lg p-[16px] flex flex-col gap-[16px]">
+      <div>
+        {/* <p className="font-melodrama font-[600]">${price}</p> */}
+        <p className="text-5xl font-melodrama font-[600] mb-[8px]">{label}</p>
+        <p>{description}</p>
+      </div>
+
+      <ul className="text-[16px] font-poppins font-[500] flex flex-col gap-[8px]">
+        {features.map((f, index) => (
+          <li key={index}>{f}</li>
+        ))}
+      </ul>
+
+      <button
+        id={id}
+        className="primary_btn !text-background !bg-foreground !w-full mt-[16px]"
+      >
+        Buy Now
+      </button>
+    </div>
+  );
+};
+
+export default Package;

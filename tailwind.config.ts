@@ -11,6 +11,11 @@ export default {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        green_overlay: "#1D311B",
+      },
+      fontFamily: {
+        poppins: ["poppins"],
+        melodrama: ["melodrama"],
       },
     },
   },

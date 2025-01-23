@@ -1,15 +1,69 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import localFont from "next/font/local";
+import { Toaster } from "react-hot-toast";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const melodrama = localFont({
+  src: [
+    {
+      path: "./fonts/melodrama/melodrama_regular.ttf",
+      weight: "400",
+      style: "normal",
+    },
+
+    {
+      path: "./fonts/melodrama/melodrama_medium.ttf",
+      weight: "500",
+      style: "normal",
+    },
+
+    {
+      path: "./fonts/melodrama/melodrama_semibold.ttf",
+      weight: "600",
+      style: "normal",
+    },
+
+    {
+      path: "./fonts/melodrama/melodrama_bold.ttf",
+      weight: "800",
+      style: "normal",
+    },
+  ],
+  variable: "--font-melodrama",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const poppins = localFont({
+  src: [
+    {
+      path: "./fonts/poppins/poppins_regular.ttf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./fonts/poppins/poppins_light.ttf",
+      weight: "200",
+      style: "normal",
+    },
+
+    {
+      path: "./fonts/poppins/poppins_medium.ttf",
+      weight: "500",
+      style: "normal",
+    },
+
+    {
+      path: "./fonts/poppins/poppins_semibold.ttf",
+      weight: "600",
+      style: "normal",
+    },
+
+    {
+      path: "./fonts/poppins/poppins_bold.ttf",
+      weight: "800",
+      style: "normal",
+    },
+  ],
+  variable: "--font-poppins",
 });
 
 export const metadata: Metadata = {
@@ -24,9 +78,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className={`${poppins.variable} ${melodrama.variable}`}>
+        <Toaster />
         {children}
       </body>
     </html>

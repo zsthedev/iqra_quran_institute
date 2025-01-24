@@ -45,25 +45,25 @@ const Courses = () => {
         ref={coursesRef}
       >
         <Course
-          image={"/about_image.jpg"}
+          image={"/noorani_qaida.webp"}
           title="Learn Noorani Qaida"
           category="Beginner"
           description="The Noorani Qaida course is designed for kids starting to learn the Quran, teaching basic Quran reading and fundamental rules."
         />
         <Course
-          image={"/about_image.jpg"}
+          image={"/quran_reading.jpg"}
           title="Onlie Quran Reading"
           category="Intermediate"
           description="Students can learn Quran reading with tajweed online from trained tutors, using a structured, step-by-step approach at home."
         />
         <Course
-          image={"/about_image.jpg"}
+          image={"/quran_with_tajweed.jpg"}
           title="Learn Quran with Tajweed"
           category="Advanced"
           description="The Quran Reading course is for Muslims of all ages who want to learn to read the Quran with proper Tajweed through structured online lessons."
         />
         <Course
-          image={"/about_image.jpg"}
+          image={"/quran_memorization.jpg"}
           title="Complete Quran Memorization"
           category="Specialized"
           description="Our experienced Quran tutors use simple, effective techniques to help students, including school children, memorize the Quran online. Join this course to memorize the full Quran or specific Surahs."

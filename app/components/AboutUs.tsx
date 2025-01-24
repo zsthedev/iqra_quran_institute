@@ -44,7 +44,7 @@ const AboutUs = () => {
   return (
     <div
       id="about-section"
-      className="w-full h-[80vh] bg-background px-5 py-3 flex items-center"
+      className="w-full h-[95vh] md:h-[80vh] bg-background px-5 py-3 flex items-center"
       ref={sectionRef}
     >
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-[16px] w-full h-full items-center">

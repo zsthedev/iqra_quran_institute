@@ -47,11 +47,11 @@ const Stats = ({ number, label }: StatsProps) => {
     <div className="w-full border rounded-md border-foreground p-[8px] text-center h-[120px] md:min-h-[200px] flex justify-center items-center flex-col">
       <p
         ref={numberRef}
-        className="text-5xl md:text-7xl font-melodrama font-[600]"
+        className="text-4xl md:text-7xl font-melodrama font-[600]"
       >
         0
       </p>
-      <p className="text-sm md:text-base">{label}</p>
+      <p className="text-xs md:text-base">{label}</p>
     </div>
   );
 };

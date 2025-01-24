@@ -1,3 +1,4 @@
+"use client";
 import React, { useState } from "react";
 import emailjs from "@emailjs/browser";
 import toast from "react-hot-toast";
@@ -117,25 +118,32 @@ const Contact = () => {
         <div className="flex flex-col justify-center">
           <h3 className="text-3xl text-center">Our Social Network</h3>
           <ul className="mt-[16px] mx-auto flex gap-[16px]">
-            <Link href={""} className="flex gap-[8px] items-center">
+            <Link href={""} target="_blank" className="flex gap-[8px] items-center">
               <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
                 <Image src={"/phone.svg"} width={24} height={24} alt="" />
               </div>
-              <p>quraninstitute.io</p>
             </Link>
 
-            <Link href={""} className="flex gap-[8px] items-center">
+            <Link
+              href={
+                "https://www.instagram.com/quraninstitute.io?igsh=ZmJ2aGcxaHlzdjE0"
+              }
+              target="_blank"
+              className="flex gap-[8px] items-center"
+            >
               <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
                 <Image src={"/facebook.svg"} width={24} height={24} alt="" />
               </div>
-              <p>quraninstitute.io</p>
             </Link>
 
-            <Link href={""} className="flex gap-[8px] items-center">
+            <Link
+              href={"https://www.facebook.com/quraninstitute.io"}
+              target="_blank"
+              className="flex gap-[8px] items-center"
+            >
               <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
                 <Image src={"/instagram.svg"} width={24} height={24} alt="" />
               </div>
-              <p>quraninstitute.io</p>
             </Link>
           </ul>
         </div>

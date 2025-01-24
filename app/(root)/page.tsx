@@ -56,8 +56,8 @@ const page = () => {
       <Works />
       <AboutUs/>
       <Courses />
-      <Testimonials />
       <Packages />
+      <Testimonials />
       <Contact />
     </>
   );

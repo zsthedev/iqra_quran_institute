@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 import localFont from "next/font/local";
 import { Toaster } from "react-hot-toast";
+import Link from "next/link";
+import Image from "next/image";
 
 const melodrama = localFont({
   src: [
@@ -10,19 +12,16 @@ const melodrama = localFont({
       weight: "400",
       style: "normal",
     },
-
     {
       path: "./fonts/melodrama/melodrama_medium.ttf",
       weight: "500",
       style: "normal",
     },
-
     {
       path: "./fonts/melodrama/melodrama_semibold.ttf",
       weight: "600",
       style: "normal",
     },
-
     {
       path: "./fonts/melodrama/melodrama_bold.ttf",
       weight: "800",
@@ -44,19 +43,16 @@ const poppins = localFont({
       weight: "200",
       style: "normal",
     },
-
     {
       path: "./fonts/poppins/poppins_medium.ttf",
       weight: "500",
       style: "normal",
     },
-
     {
       path: "./fonts/poppins/poppins_semibold.ttf",
       weight: "600",
       style: "normal",
     },
-
     {
       path: "./fonts/poppins/poppins_bold.ttf",
       weight: "800",
@@ -81,6 +77,27 @@ export default function RootLayout({
       <body className={`${poppins.variable} ${melodrama.variable}`}>
         <Toaster />
         {children}
+        <div className="w-[64px] h-[64px] rounded-full bg-red-500 fixed top-[90vh] left-[16px] z-50 overflow-hidden">
+          <Link href="">
+          <Image className="object-cover object-center" src={"/whatsapp.png"} width={64} height={64} alt=""/>
+          </Link>
+        </div>
+        <script
+          type="text/javascript"
+          dangerouslySetInnerHTML={{
+            __html: `
+              var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+              (function(){
+                var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+                s1.async=true;
+                s1.src='https://embed.tawk.to/6792c2973a84273260740568/1iiakg8q0';
+                s1.charset='UTF-8';
+                s1.setAttribute('crossorigin','*');
+                s0.parentNode.insertBefore(s1,s0);
+              })();
+            `,
+          }}
+        />
       </body>
     </html>
   );

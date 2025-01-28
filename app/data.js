@@ -4,63 +4,63 @@ export const courses = [
     title: "Learn Noorani Qaida",
     category: "Beginner",
     description:
-      "This course introduces kids to Quranic basics, helping them learn to read and understand with proper rules.",
+      "This comprehensive course introduces children to the basic principles of Quranic reading. It helps them grasp the foundational rules of pronunciation, articulation, and proper reading techniques. The course is designed to ensure that children are able to read the Quran with clarity, following the correct phonetic rules with patience and practice.",
   },
   {
     image: "/quran_reading.jpg",
     title: "Online Quran Reading",
     category: "Intermediate",
     description:
-      "Learn Quran reading at home through step-by-step lessons with tajweed from trained online instructors.",
+      "Learn Quran reading at home through a structured series of lessons. This course, guided by trained instructors, emphasizes proper tajweed (pronunciation rules) to ensure accurate reading. You will be given step-by-step guidance to enhance your Quranic reading skills from the comfort of your home.",
   },
   {
     image: "/quran_with_tajweed.jpg",
     title: "Learn Quran with Tajweed",
     category: "Advanced",
     description:
-      "This course teaches Quran reading with Tajweed, focusing on improving accuracy for all age groups.",
+      "This advanced course focuses on mastering the recitation of the Quran with Tajweed, ensuring that each letter and word is pronounced correctly according to Islamic tradition. It covers a detailed study of Tajweed rules, enabling you to read the Quran with the utmost accuracy and fluency, whether you are just starting or refining your skills.",
   },
   {
     image: "/quran_memorization.jpg",
     title: "Complete Quran Memorization",
     category: "Specialized",
     description:
-      "Join this course to memorize the Quran with expert tutors using simple techniques suited for everyone.",
+      "Join this intensive course dedicated to memorizing the entire Quran. With expert guidance and proven memorization techniques, students of all ages will be able to commit the Quran to memory. The course offers a supportive and structured approach to help you retain the verses with ease, ensuring you can preserve the teachings of the Quran.",
   },
   {
-    image: "/about_image.jpg",
+    image: "/tafseer.jpg",
     title: "Quran Translation And Tafseer",
     category: "Specialized",
     description:
-      "Explore Quranic translation and Tafseer, delving into word meanings and learning essential grammar rules.",
+      "Dive deep into the meanings and interpretations of the Quran with this course focused on Quranic translation and Tafseer. Learn how to understand the historical context, the nuances of word meanings, and the essential grammar rules of classical Arabic. This course is perfect for those who wish to gain a deeper insight into the Quranic verses and their relevance to modern life.",
   },
   {
-    image: "/about_image.jpg",
+    image: "/islamic_education.avif",
     title: "Basic Islamic Knowledge",
     category: "Specialized",
     description:
-      "Kids learn Islamic values through lessons on hadith, supplications, and Kalams in a fun, engaging way.",
+      "In this course, children will gain a foundational understanding of Islamic teachings, including important lessons on Hadith, supplications, and Islamic practices. The material is presented in a fun and engaging way, with interactive elements to ensure that kids absorb valuable lessons in a way that is both enjoyable and educational.",
   },
   {
-    image: "/about_image.jpg",
+    image: "/quran_for_kids_sisters.avif",
     title: "Quran Classes for Kids & Sisters",
     category: "Specialized",
     description:
-      "Flexible classes for kids and sisters are taught by qualified instructors to meet individual learning needs.",
+      "This course offers flexible Quran learning classes designed specifically for children and sisters. Taught by qualified instructors, the lessons are tailored to meet individual learning needs and styles. Whether for beginners or more advanced learners, the course provides a nurturing environment for all participants to improve their Quranic knowledge.",
   },
   {
-    image: "/about_image.jpg",
+    image: "/learn_arabic.jpg",
     title: "Learn Arabic Online",
     category: "Specialized",
     description:
-      "Master Arabic with structured lessons, helping you understand Quranic meanings and improve language skills.",
+      "Master the Arabic language with this structured online course designed to improve your reading, writing, and comprehension skills. Through targeted lessons, you will develop a deeper understanding of the Quranic Arabic used in the holy text, enhancing your ability to read, understand, and appreciate the Quran's meanings in its original form.",
   },
   {
-    image: "/about_image.jpg",
+    image: "/learn_prayer.jpg",
     title: "Learn Prayer (Salah)",
     category: "Specialized",
     description:
-      "This course teaches Salah and its recitation, focusing on making learning simple for kids and new Muslims.",
+      "This course provides a thorough understanding of Salah (prayer) and its recitations, focusing on simplifying the learning process for kids and new Muslims. Students will learn the proper actions, words, and spiritual significance of Salah in an interactive and easy-to-follow format, helping them feel confident and comfortable performing their prayers.",
   },
 ];
 
@@ -147,19 +147,19 @@ export const packages = [
   },
   {
     id: "6",
-    price: 200,
+    price: "Custom Price",
     label: "Custom Plan F",
     description:
-      "A tailored package for advanced learners with extra features and flexibility.",
+      "A tailored package for advanced learners offering flexibility and exclusive features. The plan is designed to meet the unique needs of each learner, with personalized options and customizable elements.",
     features: [
-      "24 Classes Per Month",
-      "06 Classes Per Week",
-      "1 Hour Per Class",
-      "$ 100 USD",
-      "£ 85 GBP",
-      "$ 145 CAD",
-      "€ 95 EUR",
-      "$ 160 AUD",
+      "Customizable Class Frequency",
+      "Flexible Class Duration",
+      "Dedicated One-on-One Sessions",
+      "Priority Scheduling",
+      "Exclusive Access to Special Content",
+      "Tailored Support and Resources",
+      "Custom Pricing Available",
+      "Access to Premium Learning Materials",
     ],
   },
 ];
@@ -222,42 +222,42 @@ export const landingCourses = [
     title: "Learn Noorani Qaida",
     category: "Beginner",
     description:
-      "This course introduces kids to Quranic basics, helping them learn to read and understand with proper rules.",
+      "This comprehensive course introduces children to the basic principles of Quranic reading. It helps them grasp the foundational rules of pronunciation, articulation, and proper reading techniques. The course is designed to ensure that children are able to read the Quran with clarity, following the correct phonetic rules with patience and practice.",
   },
   {
     image: "/quran_reading.jpg",
     title: "Online Quran Reading",
     category: "Intermediate",
     description:
-      "Learn Quran reading at home through step-by-step lessons with tajweed from trained online instructors.",
+      "Learn Quran reading at home through a structured series of lessons. This course, guided by trained instructors, emphasizes proper tajweed (pronunciation rules) to ensure accurate reading. You will be given step-by-step guidance to enhance your Quranic reading skills from the comfort of your home.",
   },
   {
     image: "/quran_with_tajweed.jpg",
     title: "Learn Quran with Tajweed",
     category: "Advanced",
     description:
-      "This course teaches Quran reading with Tajweed, focusing on improving accuracy for all age groups.",
+      "This advanced course focuses on mastering the recitation of the Quran with Tajweed, ensuring that each letter and word is pronounced correctly according to Islamic tradition. It covers a detailed study of Tajweed rules, enabling you to read the Quran with the utmost accuracy and fluency, whether you are just starting or refining your skills.",
   },
   {
     image: "/quran_memorization.jpg",
     title: "Complete Quran Memorization",
     category: "Specialized",
     description:
-      "Join this course to memorize the Quran with expert tutors using simple techniques suited for everyone.",
+      "Join this intensive course dedicated to memorizing the entire Quran. With expert guidance and proven memorization techniques, students of all ages will be able to commit the Quran to memory. The course offers a supportive and structured approach to help you retain the verses with ease, ensuring you can preserve the teachings of the Quran.",
   },
   {
-    image: "/about_image.jpg",
+    image: "/tafseer.jpg",
     title: "Quran Translation And Tafseer",
     category: "Specialized",
     description:
-      "Explore Quranic translation and Tafseer, delving into word meanings and learning essential grammar rules.",
+      "Dive deep into the meanings and interpretations of the Quran with this course focused on Quranic translation and Tafseer. Learn how to understand the historical context, the nuances of word meanings, and the essential grammar rules of classical Arabic. This course is perfect for those who wish to gain a deeper insight into the Quranic verses and their relevance to modern life.",
   },
   {
-    image: "/about_image.jpg",
+    image: "/islamic_education.avif",
     title: "Basic Islamic Knowledge",
     category: "Specialized",
     description:
-      "Kids learn Islamic values through lessons on hadith, supplications, and Kalams in a fun, engaging way.",
+      "In this course, children will gain a foundational understanding of Islamic teachings, including important lessons on Hadith, supplications, and Islamic practices. The material is presented in a fun and engaging way, with interactive elements to ensure that kids absorb valuable lessons in a way that is both enjoyable and educational.",
   },
 ];
 
@@ -294,22 +294,21 @@ export const landingPackages = [
       "$ 70 AUD",
     ],
   },
-
   {
     id: "6",
-    price: 200,
+    price: "Custom Price",
     label: "Custom Plan F",
     description:
-      "A tailored package for advanced learners with extra features and flexibility.",
+      "A tailored package for advanced learners offering flexibility and exclusive features. The plan is designed to meet the unique needs of each learner, with personalized options and customizable elements.",
     features: [
-      "24 Classes Per Month",
-      "06 Classes Per Week",
-      "1 Hour Per Class",
-      "$ 100 USD",
-      "£ 85 GBP",
-      "$ 145 CAD",
-      "€ 95 EUR",
-      "$ 160 AUD",
+      "Customizable Class Frequency",
+      "Flexible Class Duration",
+      "Dedicated One-on-One Sessions",
+      "Priority Scheduling",
+      "Exclusive Access to Special Content",
+      "Tailored Support and Resources",
+      "Custom Pricing Available",
+      "Access to Premium Learning Materials",
     ],
   },
 ];

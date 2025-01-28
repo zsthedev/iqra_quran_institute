@@ -33,12 +33,6 @@ const Page = () => {
     console.log(value);
   };
 
-  const changeHandler = (value: CountryOption | null) => {
-    if (value) {
-      setValue(value);
-    }
-  };
-
   const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!email || !name || !message || !phone || !value) {
@@ -112,9 +106,9 @@ const Page = () => {
               Now
             </h1>
             <p className="block text-center mt-[8px] md:hidden">
-                Experience our teaching methods and spiritual guidance by
-                signing up for your free trial class today.
-              </p>
+              Experience our teaching methods and spiritual guidance by signing
+              up for your free trial class today.
+            </p>
             <p className="mt-[8px] hidden md:block">
               Lorem ipsum dolor sit amet consectetur adipisicing elit.
               Necessitatibus quibusdam nobis perferendis amet distinctio aperiam
@@ -131,6 +125,7 @@ const Page = () => {
 
           <div className="w-full md:w-[49%] flex flex-col justify-center items-end">
             <form
+              onSubmit={sendEmail}
               action=""
               className="w-full 2xl:w-[600px] p-[16px] bg-white rounded-lg flex flex-col gap-[16px]"
             >
@@ -145,6 +140,8 @@ const Page = () => {
               <label htmlFor="" className="w-full">
                 <span className="inline-block mb-[4px]">Name</span>
                 <input
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
                   className="w-full p-[12px] bg-transparent border border-foreground rounded-md text-foreground outline-none"
                   type="text"
                   placeholder="Enter Your Name"
@@ -154,6 +151,8 @@ const Page = () => {
               <label htmlFor="" className="w-full">
                 <span className="inline-block mb-[4px]">Phone Number</span>
                 <input
+                  value={phone}
+                  onChange={(e) => setPhone(e.target.value)}
                   className="w-full p-[12px] bg-transparent border border-foreground rounded-md text-foreground outline-none"
                   type="text"
                   placeholder="Enter Your Phone Number"
@@ -163,6 +162,8 @@ const Page = () => {
               <label htmlFor="" className="w-full">
                 <span className="inline-block mb-[4px]">Email</span>
                 <input
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
                   className="w-full p-[12px] bg-transparent border border-foreground rounded-md text-foreground outline-none"
                   type="text"
                   placeholder="Enter Your Email"
@@ -184,12 +185,17 @@ const Page = () => {
               <label htmlFor="" className="w-full">
                 <span className="inline-block mb-[4px]">Comments</span>
                 <textarea
+                  value={message}
+                  onChange={(e) => setMessage(e.target.value)}
                   className="w-full p-[12px] bg-transparent border border-foreground rounded-md text-foreground outline-none resize-none"
                   placeholder="Add any additional comments"
                 ></textarea>
               </label>
 
-              <button className="p-[12px] bg-[#ffd73f] text-foreground rounded-md ">
+              <button
+                disabled={loading}
+                className="p-[12px] bg-[#ffd73f] text-foreground rounded-md disabled:opacity-65"
+              >
                 Apply Now
               </button>
             </form>

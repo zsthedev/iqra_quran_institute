@@ -22,7 +22,7 @@ const Course = ({ image, title, category, description }: CourseProps) => {
         <span className="text-lg lg:text-2xl font-semibold">{title}</span>
         <span className="text-sm lg:text-base">{category}</span>
       </p>
-      <p className="text-sm lg:text-base line-clamp-3">{description}</p>
+      <p className="text-sm lg:text-base line-clamp-6">{description}</p>
     </div>
   );
 };

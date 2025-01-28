@@ -3,7 +3,7 @@ import React from "react";
 
 type packageProps = {
   id: string;
-  price: number;
+  price: number | string;
   label: string;
   description: string;
   features: Array<string>;

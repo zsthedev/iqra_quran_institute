@@ -79,9 +79,16 @@ export default function RootLayout({
         {children}
         <div className="w-[64px] h-[64px] rounded-full bg-red-500 fixed top-[90vh] left-[16px] z-50 overflow-hidden">
           <Link target="_blank" href="https://wa.me/923055669989">
-          <Image className="object-cover object-center" src={"/whatsapp.png"} width={64} height={64} alt=""/>
+            <Image
+              className="object-cover object-center"
+              src={"/whatsapp.png"}
+              width={64}
+              height={64}
+              alt=""
+            />
           </Link>
         </div>
+
         <script
           type="text/javascript"
           dangerouslySetInnerHTML={{
@@ -98,6 +105,42 @@ export default function RootLayout({
             `,
           }}
         />
+
+        <script
+          type="text/javascript"
+          dangerouslySetInnerHTML={{
+            __html: `
+            var sc_project=13082118;
+            var sc_invisible=1;
+            var sc_security="f47f7e53";
+            `,
+          }}
+        />
+
+        <script
+          type="text/javascript"
+          src="https://www.statcounter.com/counter/counter.js"
+          async
+        ></script>
+
+        <noscript>
+          <div className="statcounter">
+            <a
+              title="Web Analytics Made Easy - Statcounter"
+              href="https://statcounter.com/"
+              target="_blank"
+            >
+              <Image
+                height={48}
+                width={48}
+                className="statcounter"
+                src="https://c.statcounter.com/13082118/0/f47f7e53/1/"
+                alt="Web Analytics Made Easy - Statcounter"
+                referrerPolicy="no-referrer-when-downgrade"
+              ></Image>
+            </a>
+          </div>
+        </noscript>
       </body>
     </html>
   );

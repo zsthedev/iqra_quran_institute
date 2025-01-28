@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import Testimonial from "./Testimonial";
-import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
-import { Pagination } from "swiper/modules";
+import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/navigation";
 import { testimonials } from "../data";
@@ -9,7 +8,7 @@ import Image from "next/image";
 
 const Testimonials = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
-  const sliderRef = useRef<any>(null);
+  const sliderRef = useRef<HTMLElement>(null);
 
   const handleNext = () => {
     if (currentSlide < 4) {

@@ -1,11 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // output: "export",
-  // trailingSlash: true,
+  output: "export",
   images: {
-    domains: ["https://placehold.co"], // Add the hostname here
+    dangerouslyAllowSVG: true,
+    unoptimized: true, // Disable image optimization for static export
   },
+  assetPrefix: "/", // Ensure relative paths for assets
 };
 
 export default nextConfig;

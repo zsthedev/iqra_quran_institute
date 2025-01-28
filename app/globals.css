@@ -27,7 +27,7 @@ body {
 }
 
 .primary_btn {
-  @apply w-[120px] bg-background text-foreground inline-block text-center p-[10px] transition-all ease-in rounded hover:!bg-[#ffd73f];
+  @apply w-[120px] bg-background text-foreground inline-block text-center p-[10px] transition-all ease-in rounded hover:!bg-[#ffd73f] hover:!text-foreground;
 }
 
 h2 {

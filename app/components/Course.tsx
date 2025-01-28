@@ -10,7 +10,7 @@ type CourseProps = {
 
 const Course = ({ image, title, category, description }: CourseProps) => {
   return (
-    <div className="w-full border border-foreground rounded-lg p-[8px]">
+    <div className="w-full border border-foreground rounded-lg p-[16px]">
       <Image
         src={image}
         alt="Course Image"
@@ -22,7 +22,7 @@ const Course = ({ image, title, category, description }: CourseProps) => {
         <span className="text-lg lg:text-2xl font-semibold">{title}</span>
         <span className="text-sm lg:text-base">{category}</span>
       </p>
-      <p className="text-sm lg:text-base line-clamp-2">{description}</p>
+      <p className="text-sm lg:text-base line-clamp-3">{description}</p>
     </div>
   );
 };

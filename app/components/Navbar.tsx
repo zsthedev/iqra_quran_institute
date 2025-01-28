@@ -54,12 +54,15 @@ const Navbar = () => {
 
   return (
     <nav
-      className="w-full bg-foreground text-background px-5 py-3 flex items-center justify-between fixed top-0 left-0 z-20"
+      className="w-full bg-foreground text-background px-[25px] md:px-[50px] py-3 flex items-center justify-between fixed top-0 left-0 z-20"
       ref={navRef}
     >
       {/* Logo Section */}
       <div ref={logoRef}>
-        <Link className="logo flex items-center gap-[8px]" href={"#home-section"}>
+        <Link
+          className="logo flex items-center gap-[8px]"
+          href={"#home-section"}
+        >
           <Image
             alt="Logo"
             src="/logo.svg"
@@ -111,14 +114,20 @@ const Navbar = () => {
         ref={menuRef}
       >
         <div className="flex flex-col gap-4 text-[14px] font-[400] px-5 py-4">
-          {["Home", "About", "Courses", "Packages"].map((label, index) => (
-            <Link href="" key={index}>
-              {label}
+          {[
+            { lable: "Home", value: "#home-section" },
+            { lable: "About", value: "#about-section" },
+            { lable: "Courses", value: "#courses-section" },
+            { lable: "Packages", value: "#packages-section" },
+          ].map((l, index) => (
+            <Link
+              onClick={() => setIsMenuOpen((prev) => !prev)}
+              href={l.value}
+              key={index}
+            >
+              {l.lable}
             </Link>
           ))}
-          <Link className="primary_btn" href="">
-            Free Trial
-          </Link>
         </div>
       </div>
     </nav>

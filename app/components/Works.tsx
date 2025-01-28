@@ -25,7 +25,7 @@ const Works = () => {
   }, []);
 
   return (
-    <section className="w-full px-5 py-6 min-h-[50vh] flex flex-col justify-center items-center work-section">
+    <section className="w-full flex flex-col justify-center items-center work-section p-[25px] md:p-[50px]">
       <div className="heading text-center mt-4">
         <h2 className="text-4xl font-semibold">How it Works</h2>
         <p className="mt-2 text-sm md:text-base max-w-2xl">
@@ -35,7 +35,7 @@ const Works = () => {
         </p>
       </div>
 
-      <div className="w-full grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+      <div className="w-full grid grid-cols-1 md:grid-cols-3 gap-6 mt-[25px]">
         <Work
           icon="/inquiry.svg"
           title="Send Inquiry"

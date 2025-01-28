@@ -8,22 +8,22 @@ import Image from "next/image";
 const melodrama = localFont({
   src: [
     {
-      path: "./fonts/melodrama/melodrama_regular.ttf",
+      path: "/fonts/melodrama/melodrama_regular.ttf",
       weight: "400",
       style: "normal",
     },
     {
-      path: "./fonts/melodrama/melodrama_medium.ttf",
+      path: "/fonts/melodrama/melodrama_medium.ttf",
       weight: "500",
       style: "normal",
     },
     {
-      path: "./fonts/melodrama/melodrama_semibold.ttf",
+      path: "/fonts/melodrama/melodrama_semibold.ttf",
       weight: "600",
       style: "normal",
     },
     {
-      path: "./fonts/melodrama/melodrama_bold.ttf",
+      path: "/fonts/melodrama/melodrama_bold.ttf",
       weight: "800",
       style: "normal",
     },
@@ -34,27 +34,27 @@ const melodrama = localFont({
 const poppins = localFont({
   src: [
     {
-      path: "./fonts/poppins/poppins_regular.ttf",
+      path: "/fonts/poppins/poppins_regular.ttf",
       weight: "400",
       style: "normal",
     },
     {
-      path: "./fonts/poppins/poppins_light.ttf",
+      path: "/fonts/poppins/poppins_light.ttf",
       weight: "200",
       style: "normal",
     },
     {
-      path: "./fonts/poppins/poppins_medium.ttf",
+      path: "/fonts/poppins/poppins_medium.ttf",
       weight: "500",
       style: "normal",
     },
     {
-      path: "./fonts/poppins/poppins_semibold.ttf",
+      path: "/fonts/poppins/poppins_semibold.ttf",
       weight: "600",
       style: "normal",
     },
     {
-      path: "./fonts/poppins/poppins_bold.ttf",
+      path: "/fonts/poppins/poppins_bold.ttf",
       weight: "800",
       style: "normal",
     },
@@ -78,7 +78,7 @@ export default function RootLayout({
         <Toaster />
         {children}
         <div className="w-[64px] h-[64px] rounded-full bg-red-500 fixed top-[90vh] left-[16px] z-50 overflow-hidden">
-          <Link href="">
+          <Link target="_blank" href="https://wa.me/923055669989">
           <Image className="object-cover object-center" src={"/whatsapp.png"} width={64} height={64} alt=""/>
           </Link>
         </div>

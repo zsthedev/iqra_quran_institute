@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import React, { useRef } from "react";
+import React from "react";
 import Works from "../components/Works";
 import AboutUs from "../components/AboutUs";
 import Courses from "../components/Courses";
@@ -9,10 +9,12 @@ import Packages from "../components/Packages";
 import Contact from "../components/Contact";
 
 const page = () => {
-
   return (
-    <>
-      <section id="home-section" className="w-full md:h-screen bg-foreground text-background px-5 py-3 flex flex-col">
+    <main>
+      <section
+        id="home-section"
+        className="w-full md:h-screen bg-foreground text-background flex flex-col p-[25px] md:p-[50px]"
+      >
         <div className="heading flex w-full flex-col text-center gap-[16px] mt-[72px]">
           <h1
             id="hero-header"
@@ -43,7 +45,7 @@ const page = () => {
 
         <div className="video-container w-[95%] md:w-[80%] md:h-full my-[16px] mx-auto rounded-lg overflow-hidden relative">
           <video
-            src="/video.mp4"
+            src={"/video.mp4"}
             className="w-full h-full object-cover object-center"
             autoPlay={true}
             muted={true}
@@ -54,12 +56,12 @@ const page = () => {
         </div>
       </section>
       <Works />
-      <AboutUs/>
+      <AboutUs />
       <Courses />
       <Packages />
       <Testimonials />
       <Contact />
-    </>
+    </main>
   );
 };
 

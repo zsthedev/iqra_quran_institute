@@ -3,8 +3,8 @@ export const styles = {
     ...baseStyles,
     background: "#ffffff",
     border: "1px solid #cccccc", // Matches the input field border
-    borderRadius: "4px", // Rounded corners like the input field
-    padding: "4px",
+    borderRadius: "5px", // Rounded corners like the input field
+    padding: "6px",
     outline: "none",
     color: "#162614",
     boxShadow: state.isFocused ? "0 0 0 1px #333333" : "0 0 0 1px #333333", // Optional subtle shadow for focus

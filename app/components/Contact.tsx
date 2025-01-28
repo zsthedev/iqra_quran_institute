@@ -44,9 +44,9 @@ const Contact = () => {
   return (
     <section
       id="contact-section"
-      className="w-full bg-foreground text-background px-5 py-3"
+      className="w-full bg-foreground p-[25px] md:p-[50px] text-background"
     >
-      <div className="heading mt-[16px] text-center mb-[32px] flex flex-col gap-[8px]">
+      <div className="heading mt-[16px] text-center flex flex-col gap-[8px] mb-[25px]">
         <h2 className="!text-background">Book Your Free Trial Now</h2>
         <p>
           We’re here to assist you at every step of your journey with the Holy
@@ -54,12 +54,12 @@ const Contact = () => {
           assistance you may need.
         </p>
       </div>
-      <div className="grid grid-cols-1 gap-[16px] mb-[32px]">
-        <div className="flex justify-center items-center">
+      <div className="grid grid-cols-1 gap-[16px]">
+        <div className="flex justify-center items-center ">
           <form
             onSubmit={sendEmail}
             action=""
-            className="w-full bg-transparent border border-background p-[16px] flex flex-col gap-[4px] rounded-lg"
+            className="w-full md:w-[70%] bg-transparent border border-background p-[16px] flex flex-col gap-[4px] rounded-lg"
           >
             <label htmlFor="">
               <span className="inline-block mb-[4px] text-sm">Name</span>
@@ -118,7 +118,11 @@ const Contact = () => {
         <div className="flex flex-col justify-center">
           <h3 className="text-3xl text-center">Our Social Network</h3>
           <ul className="mt-[16px] mx-auto flex gap-[16px]">
-            <Link href={""} target="_blank" className="flex gap-[8px] items-center">
+            <Link
+              href={`tel:${+12136027030}`}
+              target="_blank"
+              className="flex gap-[8px] items-center"
+            >
               <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
                 <Image src={"/phone.svg"} width={24} height={24} alt="" />
               </div>
@@ -132,7 +136,7 @@ const Contact = () => {
               className="flex gap-[8px] items-center"
             >
               <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
-                <Image src={"/facebook.svg"} width={24} height={24} alt="" />
+                <Image src={"/instagram.svg"} width={24} height={24} alt="" />
               </div>
             </Link>
 
@@ -142,7 +146,7 @@ const Contact = () => {
               className="flex gap-[8px] items-center"
             >
               <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
-                <Image src={"/instagram.svg"} width={24} height={24} alt="" />
+                <Image src={"/facebook.svg"} width={24} height={24} alt="" />
               </div>
             </Link>
           </ul>

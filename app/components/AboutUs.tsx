@@ -44,17 +44,17 @@ const AboutUs = () => {
   return (
     <div
       id="about-section"
-      className="w-full h-[95vh] md:h-[80vh] bg-background px-5 py-3 flex items-center"
+      className="w-full bg-background flex items-center p-[25px] md:p-[50px]"
       ref={sectionRef}
     >
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-[16px] w-full h-full items-center">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-[32px] w-full h-full items-center">
         {/* Image Section */}
         <div
-          className="w-full h-[300px] lg:h-full bg-white rounded-lg overflow-hidden"
+          className="w-full h-[300px] lg:h-[600px] bg-white rounded-lg overflow-hidden"
           ref={imageRef}
         >
           <Image
-            src={"/about_image.jpg"}
+            src={'/about_image.jpg'}
             width={1000}
             height={1000}
             alt="About Us Image"
@@ -86,7 +86,7 @@ const AboutUs = () => {
           </div>
 
           <div className="stats w-full grid grid-cols-3 gap-[8px]">
-            <Stats number={2} label="Years in Experience" />
+            <Stats number={2} label="Years of Experience" />
             <Stats number={100} label="Teachers" />
             <Stats number={300} label="Students " />
           </div>

@@ -1,48 +1,112 @@
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Testimonial from "./Testimonial";
+import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
+import { Pagination } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/navigation";
+import { testimonials } from "../data";
+import Image from "next/image";
 
 const Testimonials = () => {
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const sliderRef = useRef<any>(null);
+
+  const handleNext = () => {
+    if (currentSlide < 4) {
+      setCurrentSlide(currentSlide + 1);
+    }
+  };
+
+  const handlePrevious = () => {
+    if (currentSlide > 0) {
+      setCurrentSlide(currentSlide - 1);
+    }
+  };
+
+  useEffect(() => {
+    sliderRef.current.swiper.slideTo(currentSlide, 500, false);
+  }, [currentSlide]);
   return (
-    <section className="w-full min-h-[50vh] px-5 py-3">
-      <div className="heading mt-[16px]">
-        <h2>Testimonials</h2>
-        <p>
-          At Iqra Quran Institute, we provide a range of courses designed to
-          cater to students of all ages and levels. Our goal is to ensure a{" "}
-          <br />
-          comprehensive and enriching learning experience tailored to your
-          individual needs.
-        </p>
+    <section className="w-full p-[25px] md:p-[50px]">
+      <div className="heading mt-[16px] flex flex-col gap-[8px] md:gap-0  md:flex-row items-start justify-between">
+        <div>
+          <h2>Testimonials</h2>
+          <p>
+            At Iqra Quran Institute, we provide a range of courses designed to
+            cater to students of all ages and levels. Our goal is to ensure a{" "}
+            <br />
+            comprehensive and enriching learning experience tailored to your
+            individual needs.
+          </p>
+        </div>
+
+        <div className="arrows flex items-center gap-[16px]">
+          <button
+            onClick={handlePrevious}
+            className="arrow w-[56px] h-[56px] rounded-full border border-foreground flex items-center justify-center"
+          >
+            <Image
+              className="rotate-180"
+              src={"/arrow.svg"}
+              height={24}
+              width={24}
+              alt="arrows"
+            ></Image>
+          </button>
+          <button
+            onClick={handleNext}
+            className="arrow w-[56px] h-[56px] rounded-full border border-foreground flex items-center justify-center"
+          >
+            <Image
+              src={"/arrow.svg"}
+              height={24}
+              width={24}
+              alt="arrows"
+            ></Image>
+          </button>
+        </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-[16px] my-[16px]">
-        <Testimonial
-          image={"/about_image.jpg"}
-          name="Shahzaib Khan"
-          review="At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs."
-          stars={4}
-        />
+      <div className="mt-[30px] hidden xl:block">
+        <Swiper
+          ref={sliderRef}
+          spaceBetween={25}
+          slidesPerView={4}
+          onSlideChange={() => console.log("slide change")}
+          className="mySwiper"
+        >
+          {testimonials.map((t, index) => (
+            <SwiperSlide key={index}>
+              <Testimonial
+                image={t.image}
+                name={t.name}
+                review={t.review}
+                stars={t.stars}
+              />
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
 
-        <Testimonial
-          image={"/about_image.jpg"}
-          name="Shahzaib Khan"
-          review="At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs."
-          stars={1}
-        />
-
-        <Testimonial
-          image={"/about_image.jpg"}
-          name="Shahzaib Khan"
-          review="At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs."
-          stars={3}
-        />
-
-        <Testimonial
-          image={"/about_image.jpg"}
-          name="Shahzaib Khan"
-          review="At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs."
-          stars={5}
-        />
+      <div className="mt-[30px] visible md:hidden">
+        <Swiper
+          ref={sliderRef}
+          spaceBetween={25}
+          slidesPerView={1}
+          onSlideChange={() => console.log("slide change")}
+          onSwiper={(swiper) => console.log(swiper)}
+        >
+          {testimonials.map((t, index) => (
+            <SwiperSlide key={index}>
+              <Testimonial
+                image={t.image}
+                name={t.name}
+                review={t.review}
+                stars={t.stars}
+              />
+            </SwiperSlide>
+          ))}
+        </Swiper>
       </div>
     </section>
   );

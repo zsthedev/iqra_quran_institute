@@ -13,7 +13,7 @@ const page = () => {
     <main>
       <section
         id="home-section"
-        className="w-full md:h-screen bg-foreground text-background flex flex-col p-[25px] md:p-[50px]"
+        className="w-full md:min-h-screen bg-foreground text-background flex flex-col p-[25px] md:p-[50px]"
       >
         <div className="heading flex w-full flex-col text-center gap-[16px] mt-[72px]">
           <h1

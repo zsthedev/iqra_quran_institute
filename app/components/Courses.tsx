@@ -32,15 +32,19 @@ const Courses = () => {
   }, []);
 
   return (
-    <section id="courses-section" className="p-[25px] md:p-[50px]">
-      <div className="heading text-center">
-        <h2 className="text-4xl font-bold">Courses</h2>
+    <section id="courses-section" className={`p-[25px] md:p-[50px] `}>
+      <div
+        className={`heading text-center ${
+          location === "/courses" ? "!mt-[72px]" : ""
+        }`}
+      >
         <p className="text-sm lg:text-base w-full md:w-1/2 mx-auto">
           At Iqra Quran Institute, we provide a range of courses designed to
           cater to students of all ages and levels. Our goal is to ensure a
           comprehensive and enriching learning experience tailored to your
           individual needs.
         </p>
+        <h2 className="text-4xl font-bold">Our Courses</h2>
       </div>
 
       <div
@@ -50,6 +54,7 @@ const Courses = () => {
         {location === "/"
           ? courses.map((c) => (
               <Course
+                id={c.id}
                 key={c.title}
                 image={c.image}
                 title={c.title}
@@ -59,6 +64,7 @@ const Courses = () => {
             ))
           : landingCourses.map((c) => (
               <Course
+                id={c.id}
                 key={c.title}
                 image={c.image}
                 title={c.title}

@@ -61,7 +61,7 @@ const Navbar = () => {
       <div ref={logoRef}>
         <Link
           className="logo flex items-center gap-[8px]"
-          href={"#home-section"}
+          href={"/"}
         >
           <Image
             alt="Logo"

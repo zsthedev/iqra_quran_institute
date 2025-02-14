@@ -32,11 +32,17 @@ const Courses = () => {
   }, []);
 
   return (
-    <section id="courses-section" className={`p-[25px] md:p-[50px] `}>
+    <section
+      id="courses-section"
+      className={`p-[25px] md:p-[50px] 
+         ${location === "/" ? "bg-[#fffae6]" : "bg-background"} 
+`}
+    >
       <div
-        className={`heading text-center ${
-          location === "/courses" ? "!mt-[72px]" : ""
-        }`}
+        className={`heading text-center
+          
+          
+          ${location === "/courses" ? "!mt-[72px]" : ""}`}
       >
         <p className="text-sm lg:text-base w-full md:w-1/2 mx-auto">
           At Iqra Quran Institute, we provide a range of courses designed to

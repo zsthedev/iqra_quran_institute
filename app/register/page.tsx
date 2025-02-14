@@ -83,7 +83,7 @@ const Page = () => {
         </div>
       </nav>
 
-      <section className="w-full h-[90vh] md:min-h-[130vh] xl:min-h-[110vh] 2xl:min-h-[80vh]  mt-[110px] md:mt-[75px] relative">
+      <section className="w-full h-[90vh] md:min-h-[130vh] xl:min-h-[110vh] 2xl:min-h-[100vh]  mt-[110px] md:mt-[75px] relative">
         <div className="video-container w-full h-full">
           <video
             src={"/video.mp4"}

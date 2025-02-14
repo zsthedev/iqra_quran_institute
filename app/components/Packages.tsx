@@ -9,9 +9,10 @@ const Packages = () => {
   return (
     <section
       id="packages-section"
-      className={`p-[25px] md:p-[50px] ${
-        location === "/packages" ? "min-h-screen !mb-[16px]" : ""
-      } bg-[#fffae6]`}
+      className={`p-[25px] md:p-[50px]
+        
+                 ${location === "/" ? "bg-background" : "bg-[#fffae6]"} 
+${location === "/packages" ? "min-h-screen !mb-[16px]" : ""} `}
     >
       <div
         className={`heading flex flex-col gap-[8px] ${

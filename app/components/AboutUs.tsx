@@ -47,7 +47,7 @@ const AboutUs = () => {
   return (
     <div
       id="about-section"
-      className={`w-full bg-background flex items-center p-[25px] md:p-[50px] ${
+      className={`w-full  flex items-center p-[25px] md:p-[50px] ${
         path === "/about" ? "min-h-screen mt-[72px]" : ""
       }`}
       ref={sectionRef}

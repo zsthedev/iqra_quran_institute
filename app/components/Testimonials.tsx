@@ -5,6 +5,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import { testimonials } from "../data";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 
 const Testimonials = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -25,8 +26,15 @@ const Testimonials = () => {
   useEffect(() => {
     sliderRef.current.swiper.slideTo(currentSlide, 500, false);
   }, [currentSlide]);
+
+  const path = usePathname();
+
   return (
-    <section className="w-full p-[25px] md:p-[50px]">
+    <section
+      className={`w-full p-[25px] md:p-[50px] ${
+        path === "/" ? "bg-[#fffae6]" : "bg-background"
+      }`}
+    >
       <div className="heading mt-[16px] flex flex-col gap-[8px] md:gap-0  md:flex-row items-start justify-between">
         <div>
           <h2>Testimonials</h2>

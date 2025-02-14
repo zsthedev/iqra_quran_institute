@@ -99,7 +99,7 @@ const Navbar = () => {
             {courses.map((c, index) => (
               <Link
                 key={index}
-                href={c.id}
+                href={`/course/${c.id}`}
                 className="block px-4 py-2 hover:bg-gray-200"
               >
                 {c.title}

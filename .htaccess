@@ -1,0 +1,5 @@
+# Enable rewrite engine
+RewriteEngine On
+
+# Redirect /register to /register.html
+RewriteRule ^register$ /register.html [L,R=301]

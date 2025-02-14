@@ -113,7 +113,7 @@ export const courses = [
     image: "/tafseer.jpg",
     title: "Quran Translation And Tafseer",
     category: "Specialized",
-    description: `Discover the intricacies of Tafseer, Quran translation, Hadiths, grammar, and word meanings through an online course. By completing this course, you will be able to comprehend the commands of the Almighty ALLAAH with clarity and depth.`,
+    description: `Discover the intricacies of Tafseer, Quran translation, Hadiths, grammar, and word meanings through an online course. By completing this course, you will be able to comprehend the commands of the Almighty ALLAH with clarity and depth.`,
     highlights: [
       "Quranic Vocabulary",
       "Tafseer of Selected Surahs",
@@ -502,7 +502,7 @@ export const landingCourses = [
     image: "/tafseer.jpg",
     title: "Quran Translation And Tafseer",
     category: "Specialized",
-    description: `Discover the intricacies of Tafseer, Quran translation, Hadiths, grammar, and word meanings through an online course. By completing this course, you will be able to comprehend the commands of the Almighty ALLAAH with clarity and depth.`,
+    description: `Discover the intricacies of Tafseer, Quran translation, Hadiths, grammar, and word meanings through an online course. By completing this course, you will be able to comprehend the commands of the Almighty ALLAH with clarity and depth.`,
     highlights: [
       "Quranic Vocabulary",
       "Tafseer of Selected Surahs",

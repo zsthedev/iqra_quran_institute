@@ -1,12 +1,13 @@
 export const styles = {
   control: (baseStyles, state) => ({
     ...baseStyles,
-    background: "#eeee",
+    background: "#fff",
+
     borderRadius: "5px", // Rounded corners like the input field
     padding: "6px",
     outline: "none",
     color: "#162614",
-    boxShadow: state.isFocused ? "transparent" : "transparent", // Optional subtle shadow for focus
+    boxShadow: state.isFocused ? "#162614" : "#162614", // Optional subtle shadow for focus
   }),
   menu: (baseStyles) => ({
     ...baseStyles,

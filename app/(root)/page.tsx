@@ -31,7 +31,7 @@ const page = () => {
           </p>
 
           <div className="actions">
-            <Link href={"#contact-section"} className="primary_btn mr-[8px]">
+            <Link href={"/register"} className="primary_btn mr-[8px]">
               Free Trial
             </Link>
             <Link

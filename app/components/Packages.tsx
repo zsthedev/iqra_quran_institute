@@ -9,7 +9,9 @@ const Packages = () => {
   return (
     <section
       id="packages-section"
-      className={`p-[25px] md:p-[50px] ${location === "/packages" ? "min-h-screen !mb-[16px]" : ""} bg-zinc-100`}
+      className={`p-[25px] md:p-[50px] ${
+        location === "/packages" ? "min-h-screen !mb-[16px]" : ""
+      } bg-[#fffae6]`}
     >
       <div
         className={`heading flex flex-col gap-[8px] ${
@@ -25,7 +27,9 @@ const Packages = () => {
         </p>
       </div>
 
-      <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[16px] mt-[25px]`}>
+      <div
+        className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[16px] mt-[25px]`}
+      >
         {location === "/" || location === "/packages"
           ? packages.map((p) => (
               <Package

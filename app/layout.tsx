@@ -78,7 +78,7 @@ export default function RootLayout({
         <Toaster />
         {children}
         <div className="w-[64px] h-[64px] rounded-full bg-red-500 fixed top-[90vh] left-[16px] z-50 overflow-hidden">
-          <Link target="_blank" href="https://wa.me/923055669989">
+          <Link target="_blank" href="https://wa.me/+18186904685">
             <Image
               className="object-cover object-center"
               src={"/whatsapp.png"}

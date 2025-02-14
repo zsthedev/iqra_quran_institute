@@ -4,10 +4,13 @@ import React, { useEffect, useRef } from "react";
 import Stats from "./Stats";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { usePathname } from "next/navigation";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const AboutUs = () => {
+  const path = usePathname();
+
   const sectionRef = useRef(null);
   const imageRef = useRef(null);
   const contentRef = useRef(null);
@@ -44,17 +47,21 @@ const AboutUs = () => {
   return (
     <div
       id="about-section"
-      className="w-full bg-background flex items-center p-[25px] md:p-[50px]"
+      className={`w-full bg-background flex items-center p-[25px] md:p-[50px] ${
+        path === "/about" ? "min-h-screen mt-[72px]" : ""
+      }`}
       ref={sectionRef}
     >
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-[32px] w-full h-full items-center">
         {/* Image Section */}
         <div
-          className="w-full h-[300px] lg:h-[600px] bg-white rounded-lg overflow-hidden"
+          className={`w-full h-[300px]  bg-white rounded-lg overflow-hidden ${
+            path === "/about" ? "lg:h-screen" : "lg:h-[600px]"
+          }`}
           ref={imageRef}
         >
           <Image
-            src={'/about_image.jpg'}
+            src={"/about_image.jpg"}
             width={1000}
             height={1000}
             alt="About Us Image"
@@ -64,7 +71,9 @@ const AboutUs = () => {
 
         {/* Content Section */}
         <div
-          className="h-full flex flex-col justify-between items-start gap-[16px]"
+          className={`h-full flex flex-col ${
+            path === "/about" ? "justify-center" : "justify-between"
+          }  items-start gap-[16px]`}
           ref={contentRef}
         >
           <div className="heading">

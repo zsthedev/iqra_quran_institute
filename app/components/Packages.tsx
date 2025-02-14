@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import Package from "./Package";
 import { landingPackages, packages } from "../data";
@@ -6,8 +7,17 @@ import { usePathname } from "next/navigation";
 const Packages = () => {
   const location = usePathname();
   return (
-    <section id="packages-section" className="p-[25px] md:p-[50px]">
-      <div className="heading flex flex-col gap-[8px]">
+    <section
+      id="packages-section"
+      className={`p-[25px] md:p-[50px] ${
+        location === "/packages" ? "min-h-screen !mb-[16px]" : ""
+      } bg-[#fffae6]`}
+    >
+      <div
+        className={`heading flex flex-col gap-[8px] ${
+          location === "/packages" ? "mt-[72px]" : ""
+        }`}
+      >
         <h2>Our Packages</h2>
         <p>
           At Iqra Quran Institute, we offer flexible and affordable packages to
@@ -17,8 +27,10 @@ const Packages = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[16px] mt-[25px]">
-        {location === "/"
+      <div
+        className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[16px] mt-[25px]`}
+      >
+        {location === "/" || location === "/packages"
           ? packages.map((p) => (
               <Package
                 key={p.id}

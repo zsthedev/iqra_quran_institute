@@ -1,5 +1,4 @@
-# Enable rewrite engine
 RewriteEngine On
-
-# Redirect /register to /register.html
-RewriteRule ^register$ /register.html [L,R=301]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /$1/index.html [L,QSA]

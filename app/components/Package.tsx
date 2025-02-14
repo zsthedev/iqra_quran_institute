@@ -13,7 +13,7 @@ const Package = ({ id, label, description, features }: packageProps) => {
     <div className="w-full border border-foreground rounded-lg p-[16px] flex flex-col gap-[16px]">
       <div>
         {/* <p className="font-melodrama font-[600]">${price}</p> */}
-        <p className="text-5xl font-melodrama font-[600] mb-[8px]">{label}</p>
+        <p className="text-4xl font-melodrama font-[500] mb-[8px]">{label}</p>
         <p>{description}</p>
       </div>
 

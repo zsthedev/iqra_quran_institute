@@ -25,7 +25,7 @@ const Works = () => {
   }, []);
 
   return (
-    <section className="w-full flex flex-col justify-center items-center work-section p-[25px] md:p-[50px]">
+    <section className="w-full flex flex-col justify-center items-center work-section p-[25px] md:p-[50px] bg-[#fffae6]">
       <div className="heading text-center mt-4">
         <h2 className="text-4xl font-semibold">How it Works</h2>
         <p className="mt-2 text-sm md:text-base max-w-2xl">

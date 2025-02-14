@@ -72,18 +72,18 @@ const Page = () => {
         </div>
         <div className="numbers text-background flex items-center gap-[16px]">
           <div className="number flex items-center gap-[8px]">
-            <Image src={"/usa.png"} height={36} width={36} alt="Number" />
-            <p className="">923165296678</p>
-          </div>
-
-          <div className="number flex items-center gap-[8px]">
-            <Image src={"/uk.png"} height={36} width={36} alt="Number" />
-            <p className="">923165296678</p>
+            <Link
+              className="bg-yellow-50 text-foreground px-3 py-2 rounded-md flex items-center gap-[8px]"
+              href={"https://wa.me/+18186904685"}
+            >
+              <Image src={"/phone.svg"} alt="Phone" width={24} height={24} />
+              <p className="">+18186904685</p>
+            </Link>
           </div>
         </div>
       </nav>
 
-      <section className="w-full h-[90vh] md:h-[130vh] xl:h-[100vh] 2xl:h-[80vh]  mt-[110px] md:mt-[75px] relative">
+      <section className="w-full h-[90vh] md:min-h-[130vh] xl:min-h-[110vh] 2xl:min-h-[80vh]  mt-[110px] md:mt-[75px] relative">
         <div className="video-container w-full h-full">
           <video
             src={"/video.mp4"}
@@ -110,10 +110,7 @@ const Page = () => {
               up for your free trial class today.
             </p>
             <p className="mt-[8px] hidden md:block">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Necessitatibus quibusdam nobis perferendis amet distinctio aperiam
-              error quia, qui aliquid incidunt adipisci deleniti quae esse
-              veniam natus ratione beatae, obcaecati ad?
+              Best online quran classes for kids and adults men and women
             </p>
             <Link
               className="!hidden md:!block primary_btn !w-fit mt-[16px] !bg-gradient-to-r from-green-400 to-teal-600 font-[500]"
@@ -127,7 +124,7 @@ const Page = () => {
             <form
               onSubmit={sendEmail}
               action=""
-              className="w-full 2xl:w-[600px] p-[16px] bg-white rounded-lg flex flex-col gap-[16px]"
+              className="w-full max-w-[400px] 2xl:w-[600px] p-[16px] bg-white/60 rounded-lg flex flex-col gap-[16px]"
             >
               <h2 className="text-foreground text-2xl font-bold !mb-0 font-poppins hidden md:block">
                 Join Our Free Trial
@@ -142,7 +139,7 @@ const Page = () => {
                 <input
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  className="w-full p-[12px] bg-transparent border border-foreground rounded-md text-foreground outline-none"
+                  className="w-full p-[12px] border border-foreground/20  rounded-md text-foreground outline-none"
                   type="text"
                   placeholder="Enter Your Name"
                 />
@@ -153,7 +150,7 @@ const Page = () => {
                 <input
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  className="w-full p-[12px] bg-transparent border border-foreground rounded-md text-foreground outline-none"
+                  className="w-full p-[12px] rounded-md border border-foreground/20 text-foreground outline-none"
                   type="text"
                   placeholder="Enter Your Phone Number"
                 />
@@ -164,7 +161,7 @@ const Page = () => {
                 <input
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full p-[12px] bg-transparent border border-foreground rounded-md text-foreground outline-none"
+                  className="w-full p-[12px] rounded-md border border-foreground/20 text-foreground outline-none"
                   type="text"
                   placeholder="Enter Your Email"
                 />
@@ -187,7 +184,7 @@ const Page = () => {
                 <textarea
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  className="w-full p-[12px] bg-transparent border border-foreground rounded-md text-foreground outline-none resize-none"
+                  className="w-full p-[12px] border border-foreground/20 rounded-md text-foreground outline-none resize-none"
                   placeholder="Add any additional comments"
                 ></textarea>
               </label>

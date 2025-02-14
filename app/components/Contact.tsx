@@ -4,6 +4,7 @@ import emailjs from "@emailjs/browser";
 import toast from "react-hot-toast";
 import Link from "next/link";
 import Image from "next/image";
+import { useParams } from "next/navigation";
 const Contact = () => {
   const [email, setEmail] = useState("");
   const [name, setName] = useState("");
@@ -40,6 +41,8 @@ const Contact = () => {
         }
       );
   };
+
+  const location = useParams();
 
   return (
     <section
@@ -115,8 +118,12 @@ const Contact = () => {
           </form>
         </div>
 
-        <div className="flex flex-col justify-center">
-          <h3 className="text-3xl text-center">Our Social Network</h3>
+        <div
+          className={`${
+            location == "/" ? "flex flex-col justify-center" : "hidden"
+          }`}
+        >
+          ;<h3 className="text-3xl text-center">Our Social Network</h3>
           <ul className="mt-[16px] mx-auto flex gap-[16px]">
             <Link
               href={`tel:${+12136027030}`}

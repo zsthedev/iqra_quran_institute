@@ -9,13 +9,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        background: "#fff",
+        foreground: "#162614",
         green_overlay: "#1D311B",
       },
       fontFamily: {
         poppins: ["poppins"],
-        melodrama: ["melodrama"],
+        melodrama: ["poppins"],
       },
     },
   },

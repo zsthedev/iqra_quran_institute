@@ -1,66 +1,237 @@
 export const courses = [
   {
+    id: "noorani-qaida",
     image: "/noorani_qaida.webp",
     title: "Learn Noorani Qaida",
     category: "Beginner",
-    description:
-      "This comprehensive course introduces children to the basic principles of Quranic reading. It helps them grasp the foundational rules of pronunciation, articulation, and proper reading techniques. The course is designed to ensure that children are able to read the Quran with clarity, following the correct phonetic rules with patience and practice.",
+    description: `The Noorani Qaida course for kids has been specifically designed for students who are taking their first steps in learning the Quran. This course offers an opportunity for students to learn the Noorani Qaida along with the fundamental rules of reading the Quran.`,
+    highlights: [
+      "Arabic Alphabet & Their Proper Pronunciation",
+      "Letter Recognition",
+      "Letter Positions",
+      "Connecting Letters",
+      "Short Vowels (Harakat)",
+      "Long Vowels (Huroof Maddah)",
+      "Sukoon",
+      "Tanween",
+      "Letters of Leen",
+      "Rules of Noon Sakinah & Tanween",
+      "Rules of Raa",
+      "Rules of Laam",
+      "Noon Qutni",
+      "Waqf (Proper Pausing and Stopping)",
+    ],
+    ageRecommendation: "3 to 6 years",
+    benefits: [
+      "Fun & Engaging Learning Experience",
+      "Expert Tutors",
+      "Interactive & Personalized Sessions",
+      "Flexible Timings",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "quran-reading",
     image: "/quran_reading.jpg",
     title: "Online Quran Reading",
     category: "Intermediate",
-    description:
-      "Learn Quran reading at home through a structured series of lessons. This course, guided by trained instructors, emphasizes proper tajweed (pronunciation rules) to ensure accurate reading. You will be given step-by-step guidance to enhance your Quranic reading skills from the comfort of your home.",
+    description: `Under the guidance of trained tutors and experienced staff, students can learn to read the Quran with tajweed at the highest level online, all from the comfort of their own homes and through a structured lesson-by-lesson approach.`,
+    highlights: [
+      "Quranic Alphabet & Pronunciation",
+      "Basic Tajweed Rules",
+      "Word-by-Word Reading Practice",
+      "Fluency Development",
+      "Correct Recitation Techniques",
+    ],
+    ageRecommendation: "7 years and above",
+    benefits: [
+      "Structured Lesson Plans",
+      "Experienced Tutors",
+      "Flexible Scheduling",
+      "Progress Tracking",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "quran-tajweed",
     image: "/quran_with_tajweed.jpg",
     title: "Learn Quran with Tajweed",
     category: "Advanced",
-    description:
-      "This advanced course focuses on mastering the recitation of the Quran with Tajweed, ensuring that each letter and word is pronounced correctly according to Islamic tradition. It covers a detailed study of Tajweed rules, enabling you to read the Quran with the utmost accuracy and fluency, whether you are just starting or refining your skills.",
+    description: `The "Quran Reading" course has been created for Muslims of all ages worldwide, including children and adults, who may not be able to read the Quran with the proper rules of Tajweed. This online course aims to provide structured guidance in learning how to read the Quran correctly.`,
+    highlights: [
+      "Advanced Tajweed Rules",
+      "Makharij (Articulation Points)",
+      "Ghunnah & Qalqalah",
+      "Rules of Meem Sakinah",
+      "Practical Recitation Practice",
+    ],
+    ageRecommendation: "10 years and above",
+    benefits: [
+      "Expert Tajweed Tutors",
+      "Personalized Feedback",
+      "Interactive Sessions",
+      "Flexible Timings",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "quran-memorization",
     image: "/quran_memorization.jpg",
     title: "Complete Quran Memorization",
     category: "Specialized",
-    description:
-      "Join this intensive course dedicated to memorizing the entire Quran. With expert guidance and proven memorization techniques, students of all ages will be able to commit the Quran to memory. The course offers a supportive and structured approach to help you retain the verses with ease, ensuring you can preserve the teachings of the Quran.",
+    description: `Our Quran tutors utilize simple yet highly effective techniques to help students memorize the Quran online in a short period of time. With the help of our experienced teachers, even school-going children can memorize the Quran online. Whether you want to memorize the complete Quran or specific parts or Suras, you can join this course to achieve your goals.`,
+    highlights: [
+      "Memorization Techniques",
+      "Revision Strategies",
+      "Tajweed Integration",
+      "Progress Assessments",
+      "Personalized Memorization Plans",
+    ],
+    ageRecommendation: "8 years and above",
+    benefits: [
+      "Expert Memorization Tutors",
+      "Structured Memorization Plans",
+      "Flexible Scheduling",
+      "Regular Progress Tracking",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "quran-tafseer",
     image: "/tafseer.jpg",
     title: "Quran Translation And Tafseer",
     category: "Specialized",
-    description:
-      "Dive deep into the meanings and interpretations of the Quran with this course focused on Quranic translation and Tafseer. Learn how to understand the historical context, the nuances of word meanings, and the essential grammar rules of classical Arabic. This course is perfect for those who wish to gain a deeper insight into the Quranic verses and their relevance to modern life.",
+    description: `Discover the intricacies of Tafseer, Quran translation, Hadiths, grammar, and word meanings through an online course. By completing this course, you will be able to comprehend the commands of the Almighty ALLAH with clarity and depth.`,
+    highlights: [
+      "Quranic Vocabulary",
+      "Tafseer of Selected Surahs",
+      "Contextual Understanding",
+      "Hadith Integration",
+      "Grammar & Language Analysis",
+    ],
+    ageRecommendation: "12 years and above",
+    benefits: [
+      "Expert Scholars",
+      "In-Depth Understanding",
+      "Interactive Discussions",
+      "Flexible Learning",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "basic-islamic-knowledge",
     image: "/islamic_education.avif",
     title: "Basic Islamic Knowledge",
     category: "Specialized",
-    description:
-      "In this course, children will gain a foundational understanding of Islamic teachings, including important lessons on Hadith, supplications, and Islamic practices. The material is presented in a fun and engaging way, with interactive elements to ensure that kids absorb valuable lessons in a way that is both enjoyable and educational.",
+    description: `In today's fast-paced world, Eonlinequran offers a course for children that teaches the fundamentals of hadith and supplications & Kalams. This course aims to help children enhance their daily routine in accordance with Islamic values.`,
+    highlights: [
+      "Basic Aqeedah (Beliefs)",
+      "Hadith Studies",
+      "Daily Supplications (Duas)",
+      "Islamic Etiquette",
+      "Introduction to Prophets",
+    ],
+    ageRecommendation: "5 years and above",
+    benefits: [
+      "Child-Friendly Learning",
+      "Experienced Instructors",
+      "Interactive Sessions",
+      "Practical Application",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "quran-kids-sisters",
     image: "/quran_for_kids_sisters.avif",
     title: "Quran Classes for Kids & Sisters",
     category: "Specialized",
-    description:
-      "This course offers flexible Quran learning classes designed specifically for children and sisters. Taught by qualified instructors, the lessons are tailored to meet individual learning needs and styles. Whether for beginners or more advanced learners, the course provides a nurturing environment for all participants to improve their Quranic knowledge.",
+    description: `Our program offers customized classes for children and sisters at times that suit their schedule. They will have access to highly qualified male and female instructors who are equipped to meet their individual learning needs and enhance their knowledge.`,
+    highlights: [
+      "Customized Learning Plans",
+      "Female Tutors for Sisters",
+      "Child-Friendly Teaching Methods",
+      "Flexible Scheduling",
+      "Progress Tracking",
+    ],
+    ageRecommendation: "All Ages",
+    benefits: [
+      "Personalized Attention",
+      "Safe Learning Environment",
+      "Experienced Tutors",
+      "Flexible Timings",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "learn-arabic",
     image: "/learn_arabic.jpg",
     title: "Learn Arabic Online",
     category: "Specialized",
-    description:
-      "Master the Arabic language with this structured online course designed to improve your reading, writing, and comprehension skills. Through targeted lessons, you will develop a deeper understanding of the Quranic Arabic used in the holy text, enhancing your ability to read, understand, and appreciate the Quran's meanings in its original form.",
+    description: `Becoming a member of E Online Quran makes it effortless to learn Arabic online. Our online Arabic lessons are specifically crafted to help learners comprehend the translation of the Holy Quran, ensuring that everyone can learn and benefit.`,
+    highlights: [
+      "Arabic Grammar",
+      "Vocabulary Building",
+      "Quranic Arabic",
+      "Conversational Arabic",
+      "Reading & Writing Skills",
+    ],
+    ageRecommendation: "8 years and above",
+    benefits: [
+      "Expert Arabic Tutors",
+      "Structured Curriculum",
+      "Interactive Learning",
+      "Flexible Scheduling",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "learn-prayer",
     image: "/learn_prayer.jpg",
     title: "Learn Prayer (Salah)",
     category: "Specialized",
-    description:
-      "This course provides a thorough understanding of Salah (prayer) and its recitations, focusing on simplifying the learning process for kids and new Muslims. Students will learn the proper actions, words, and spiritual significance of Salah in an interactive and easy-to-follow format, helping them feel confident and comfortable performing their prayers.",
+    description: `Our course is tailored to teach children and new Muslims how to perform Salah and recite the words of Allah in Arabic, in a straightforward and time-efficient manner. It is designed with simplicity in mind to make learning these important aspects of Islam easy and accessible.`,
+    highlights: [
+      "Steps of Salah",
+      "Arabic Recitation",
+      "Wudu (Ablution)",
+      "Duas in Salah",
+      "Common Mistakes & Corrections",
+    ],
+    ageRecommendation: "All Ages",
+    benefits: [
+      "Simple & Clear Instructions",
+      "Experienced Tutors",
+      "Interactive Learning",
+      "Flexible Scheduling",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
 ];
 
@@ -148,7 +319,7 @@ export const packages = [
   {
     id: "6",
     price: "Custom Price",
-    label: "Custom Plan F",
+    label: "Custom Plan",
     description:
       "A tailored package for advanced learners offering flexibility and exclusive features. The plan is designed to meet the unique needs of each learner, with personalized options and customizable elements.",
     features: [
@@ -166,98 +337,215 @@ export const packages = [
 
 export const testimonials = [
   {
-    image: "/about_image.jpg",
-    name: "Shahzaib Khan",
+    image: "/placeholder.jpg",
+    name: "Aisha Farooq",
     review:
-      "At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs.",
+      "Iqran Quran Institute has transformed my understanding of the Quran. The teachers are incredibly patient and knowledgeable, making learning both engaging and rewarding.",
+    stars: 5,
+  },
+  {
+    image: "/placeholder.jpg",
+    name: "Omar Siddiqui",
+    review:
+      "The best online Quran classes I have ever attended! The flexible schedules and one-on-one sessions have helped me improve my Tajweed significantly.",
+    stars: 5,
+  },
+  {
+    image: "/placeholder.jpg",
+    name: "Fatima Ahmed",
+    review:
+      "I enrolled my children at Iqran Quran Institute, and I’m amazed at their progress. The instructors make learning fun and interactive, ensuring that the kids stay engaged.",
     stars: 4,
   },
   {
-    image: "/about_image.jpg",
-    name: "Shahzaib Khan",
+    image: "/placeholder.jpg",
+    name: "Hassan Malik",
     review:
-      "At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs.",
+      "Highly recommended! The curriculum is well-structured, and the teachers genuinely care about the students' progress. I have gained a deeper understanding of the Quranic teachings.",
+    stars: 5,
+  },
+  {
+    image: "/placeholder.jpg",
+    name: "Zara Khalid",
+    review:
+      "I was struggling with memorization, but the guidance and techniques taught here have made it much easier. The personalized approach really makes a difference.",
     stars: 4,
   },
   {
-    image: "/about_image.jpg",
-    name: "Shahzaib Khan",
+    image: "/placeholder.jpg",
+    name: "Mohammed Bilal",
     review:
-      "At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs.",
-    stars: 4,
+      "Iqran Quran Institute is the perfect place for anyone looking to learn the Quran with proper pronunciation and meaning. The teachers are truly dedicated and knowledgeable.",
+    stars: 5,
   },
   {
-    image: "/about_image.jpg",
-    name: "Shahzaib Khan",
+    image: "/placeholder.jpg",
+    name: "Sana Javed",
     review:
-      "At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs.",
-    stars: 4,
-  },
-  {
-    image: "/about_image.jpg",
-    name: "Shahzaib Khan",
-    review:
-      "At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs.",
-    stars: 4,
-  },
-  {
-    image: "/about_image.jpg",
-    name: "Shahzaib Khan",
-    review:
-      "At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs.",
-    stars: 4,
-  },
-  {
-    image: "/about_image.jpg",
-    name: "Shahzaib Khan",
-    review:
-      "At Iqran Quran Institute, we provide a range of courses designed to cater to students of all ages and levels. Our goal is to ensure a comprehensive and enriching learning experience tailored to your individual needs.",
+      "From the first session, I felt welcomed and encouraged. The lessons are structured in a way that makes learning easy and effective. A great experience overall!",
     stars: 4,
   },
 ];
 
 export const landingCourses = [
   {
+    id: "noorani-qaida",
     image: "/noorani_qaida.webp",
     title: "Learn Noorani Qaida",
     category: "Beginner",
-    description:
-      "This comprehensive course introduces children to the basic principles of Quranic reading. It helps them grasp the foundational rules of pronunciation, articulation, and proper reading techniques. The course is designed to ensure that children are able to read the Quran with clarity, following the correct phonetic rules with patience and practice.",
+    description: `The Noorani Qaida course for kids has been specifically designed for students who are taking their first steps in learning the Quran. This course offers an opportunity for students to learn the Noorani Qaida along with the fundamental rules of reading the Quran.`,
+    highlights: [
+      "Arabic Alphabet & Their Proper Pronunciation",
+      "Letter Recognition",
+      "Letter Positions",
+      "Connecting Letters",
+      "Short Vowels (Harakat)",
+      "Long Vowels (Huroof Maddah)",
+      "Sukoon",
+      "Tanween",
+      "Letters of Leen",
+      "Rules of Noon Sakinah & Tanween",
+      "Rules of Raa",
+      "Rules of Laam",
+      "Noon Qutni",
+      "Waqf (Proper Pausing and Stopping)",
+    ],
+    ageRecommendation: "3 to 6 years",
+    benefits: [
+      "Fun & Engaging Learning Experience",
+      "Expert Tutors",
+      "Interactive & Personalized Sessions",
+      "Flexible Timings",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "quran-reading",
     image: "/quran_reading.jpg",
     title: "Online Quran Reading",
     category: "Intermediate",
-    description:
-      "Learn Quran reading at home through a structured series of lessons. This course, guided by trained instructors, emphasizes proper tajweed (pronunciation rules) to ensure accurate reading. You will be given step-by-step guidance to enhance your Quranic reading skills from the comfort of your home.",
+    description: `Under the guidance of trained tutors and experienced staff, students can learn to read the Quran with tajweed at the highest level online, all from the comfort of their own homes and through a structured lesson-by-lesson approach.`,
+    highlights: [
+      "Quranic Alphabet & Pronunciation",
+      "Basic Tajweed Rules",
+      "Word-by-Word Reading Practice",
+      "Fluency Development",
+      "Correct Recitation Techniques",
+    ],
+    ageRecommendation: "7 years and above",
+    benefits: [
+      "Structured Lesson Plans",
+      "Experienced Tutors",
+      "Flexible Scheduling",
+      "Progress Tracking",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "quran-tajweed",
     image: "/quran_with_tajweed.jpg",
     title: "Learn Quran with Tajweed",
     category: "Advanced",
-    description:
-      "This advanced course focuses on mastering the recitation of the Quran with Tajweed, ensuring that each letter and word is pronounced correctly according to Islamic tradition. It covers a detailed study of Tajweed rules, enabling you to read the Quran with the utmost accuracy and fluency, whether you are just starting or refining your skills.",
+    description: `The "Quran Reading" course has been created for Muslims of all ages worldwide, including children and adults, who may not be able to read the Quran with the proper rules of Tajweed. This online course aims to provide structured guidance in learning how to read the Quran correctly.`,
+    highlights: [
+      "Advanced Tajweed Rules",
+      "Makharij (Articulation Points)",
+      "Ghunnah & Qalqalah",
+      "Rules of Meem Sakinah",
+      "Practical Recitation Practice",
+    ],
+    ageRecommendation: "10 years and above",
+    benefits: [
+      "Expert Tajweed Tutors",
+      "Personalized Feedback",
+      "Interactive Sessions",
+      "Flexible Timings",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "quran-memorization",
     image: "/quran_memorization.jpg",
     title: "Complete Quran Memorization",
     category: "Specialized",
-    description:
-      "Join this intensive course dedicated to memorizing the entire Quran. With expert guidance and proven memorization techniques, students of all ages will be able to commit the Quran to memory. The course offers a supportive and structured approach to help you retain the verses with ease, ensuring you can preserve the teachings of the Quran.",
+    description: `Our Quran tutors utilize simple yet highly effective techniques to help students memorize the Quran online in a short period of time. With the help of our experienced teachers, even school-going children can memorize the Quran online. Whether you want to memorize the complete Quran or specific parts or Suras, you can join this course to achieve your goals.`,
+    highlights: [
+      "Memorization Techniques",
+      "Revision Strategies",
+      "Tajweed Integration",
+      "Progress Assessments",
+      "Personalized Memorization Plans",
+    ],
+    ageRecommendation: "8 years and above",
+    benefits: [
+      "Expert Memorization Tutors",
+      "Structured Memorization Plans",
+      "Flexible Scheduling",
+      "Regular Progress Tracking",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "quran-tafseer",
     image: "/tafseer.jpg",
     title: "Quran Translation And Tafseer",
     category: "Specialized",
-    description:
-      "Dive deep into the meanings and interpretations of the Quran with this course focused on Quranic translation and Tafseer. Learn how to understand the historical context, the nuances of word meanings, and the essential grammar rules of classical Arabic. This course is perfect for those who wish to gain a deeper insight into the Quranic verses and their relevance to modern life.",
+    description: `Discover the intricacies of Tafseer, Quran translation, Hadiths, grammar, and word meanings through an online course. By completing this course, you will be able to comprehend the commands of the Almighty ALLAH with clarity and depth.`,
+    highlights: [
+      "Quranic Vocabulary",
+      "Tafseer of Selected Surahs",
+      "Contextual Understanding",
+      "Hadith Integration",
+      "Grammar & Language Analysis",
+    ],
+    ageRecommendation: "12 years and above",
+    benefits: [
+      "Expert Scholars",
+      "In-Depth Understanding",
+      "Interactive Discussions",
+      "Flexible Learning",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
   {
+    id: "basic-islamic-knowledge",
     image: "/islamic_education.avif",
     title: "Basic Islamic Knowledge",
     category: "Specialized",
-    description:
-      "In this course, children will gain a foundational understanding of Islamic teachings, including important lessons on Hadith, supplications, and Islamic practices. The material is presented in a fun and engaging way, with interactive elements to ensure that kids absorb valuable lessons in a way that is both enjoyable and educational.",
+    description: `In today's fast-paced world, Eonlinequran offers a course for children that teaches the fundamentals of hadith and supplications & Kalams. This course aims to help children enhance their daily routine in accordance with Islamic values.`,
+    highlights: [
+      "Basic Aqeedah (Beliefs)",
+      "Hadith Studies",
+      "Daily Supplications (Duas)",
+      "Islamic Etiquette",
+      "Introduction to Prophets",
+    ],
+    ageRecommendation: "5 years and above",
+    benefits: [
+      "Child-Friendly Learning",
+      "Experienced Instructors",
+      "Interactive Sessions",
+      "Practical Application",
+    ],
+    registration: {
+      freeTrial: true,
+      bookingLink: "https://quraninstitute.io/register",
+    },
   },
 ];
 
@@ -297,7 +585,7 @@ export const landingPackages = [
   {
     id: "6",
     price: "Custom Price",
-    label: "Custom Plan F",
+    label: "Custom Plan",
     description:
       "A tailored package for advanced learners offering flexibility and exclusive features. The plan is designed to meet the unique needs of each learner, with personalized options and customizable elements.",
     features: [

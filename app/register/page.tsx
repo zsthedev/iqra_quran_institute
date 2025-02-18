@@ -13,6 +13,7 @@ import emailjs from "@emailjs/browser";
 import Select from "react-select";
 import countryList from "react-select-country-list";
 import { styles } from "../selectStyle";
+import { useRouter } from "next/router";
 const Page = () => {
   const [email, setEmail] = useState("");
   const [name, setName] = useState("");
@@ -32,19 +33,20 @@ const Page = () => {
     setValue(selected);
     console.log(value);
   };
+  const router = useRouter();
 
   const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!email || !name || !message || !phone || !value) {
+    if (!email || !name || !phone) {
       return toast.error("Please enter all fields");
     }
 
     const templateParams = {
       from_email: email,
       message: `Name: ${name},
-        Country: ${value.label}
+        Country: ${value?.label || "Nill"}
         Phone: ${phone}
-        Message: ${message}
+        Message: ${message || "Nill"}
         `,
     };
     setLoading(true);
@@ -56,6 +58,7 @@ const Page = () => {
         () => {
           toast.success("Message sent successfully");
           setLoading(false);
+          router.push("/thanks");
         },
         (err) => {
           toast.error(err);
@@ -135,7 +138,7 @@ const Page = () => {
               </p>
 
               <label htmlFor="" className="w-full">
-                <span className="inline-block mb-[4px]">Name</span>
+                {/* <span className="inline-block mb-[4px]">Name</span> */}
                 <input
                   value={name}
                   onChange={(e) => setName(e.target.value)}
@@ -146,7 +149,7 @@ const Page = () => {
               </label>
 
               <label htmlFor="" className="w-full">
-                <span className="inline-block mb-[4px]">Phone Number</span>
+                {/* <span className="inline-block mb-[4px]">Phone Number</span> */}
                 <input
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
@@ -157,7 +160,7 @@ const Page = () => {
               </label>
 
               <label htmlFor="" className="w-full">
-                <span className="inline-block mb-[4px]">Email</span>
+                {/* <span className="inline-block mb-[4px]">Email</span> */}
                 <input
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
@@ -168,7 +171,7 @@ const Page = () => {
               </label>
 
               <label htmlFor="" className="w-full">
-                <span className="inline-block mb-[4px]">Country</span>
+                {/* <span className="inline-block mb-[4px]">Country</span> */}
                 <Select
                   isClearable={true}
                   options={options}
@@ -180,7 +183,7 @@ const Page = () => {
               </label>
 
               <label htmlFor="" className="w-full">
-                <span className="inline-block mb-[4px]">Comments</span>
+                {/* <span className="inline-block mb-[4px]">Comments</span> */}
                 <textarea
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}

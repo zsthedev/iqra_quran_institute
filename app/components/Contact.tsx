@@ -4,7 +4,8 @@ import emailjs from "@emailjs/browser";
 import toast from "react-hot-toast";
 import Link from "next/link";
 import Image from "next/image";
-import { useParams } from "next/navigation";
+import { useParams, usePathname, useRouter } from "next/navigation";
+
 const Contact = () => {
   const [email, setEmail] = useState("");
   const [name, setName] = useState("");
@@ -20,9 +21,12 @@ const Contact = () => {
     `,
   };
 
-  const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
+  const router = useRouter();
+  const pathname = usePathname(); // Get current route
+
+  const sendEmail = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!email || !name || !message || !phone) {
+    if (!email || !name || !phone) {
       return toast.error("Please enter all fields");
     }
     setLoading(true);
@@ -34,15 +38,14 @@ const Contact = () => {
         () => {
           toast.success("Message sent successfully");
           setLoading(false);
+          router.push("/thanks"); 
         },
         (err) => {
-          toast.error(err);
-          setLoading(true);
+          toast.error(err.text);
+          setLoading(false);
         }
       );
   };
-
-  const location = useParams();
 
   return (
     <section
@@ -58,13 +61,12 @@ const Contact = () => {
         </p>
       </div>
       <div className="grid grid-cols-1 gap-[16px]">
-        <div className="flex justify-center items-center ">
+        <div className="flex justify-center items-center">
           <form
             onSubmit={sendEmail}
-            action=""
             className="w-full md:w-[70%] bg-transparent border border-background p-[16px] flex flex-col gap-[4px] rounded-lg"
           >
-            <label htmlFor="">
+            <label>
               <span className="inline-block mb-[4px] text-sm">Name</span>
               <input
                 value={name}
@@ -75,7 +77,7 @@ const Contact = () => {
               />
             </label>
 
-            <label htmlFor="">
+            <label>
               <span className="inline-block mb-[4px] text-sm">
                 Phone Number
               </span>
@@ -88,7 +90,7 @@ const Contact = () => {
               />
             </label>
 
-            <label htmlFor="">
+            <label>
               <span className="inline-block mb-[4px] text-sm">Email</span>
               <input
                 value={email}
@@ -99,13 +101,13 @@ const Contact = () => {
               />
             </label>
 
-            <label htmlFor="">
+            <label>
               <span className="inline-block mb-[4px] text-sm">Message</span>
               <textarea
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 placeholder="Enter Your Message"
-                className="w-full p-[12px] outline-none border-none rounded-md bg-green_overlay text-background placeholder:text-yellow-50 min-h-[120px] "
+                className="w-full p-[12px] outline-none border-none rounded-md bg-green_overlay text-background placeholder:text-yellow-50 min-h-[120px]"
               ></textarea>
             </label>
 
@@ -118,46 +120,60 @@ const Contact = () => {
           </form>
         </div>
 
-        <div
-          className={`${
-            location == "/" ? "flex flex-col justify-center" : "hidden"
-          }`}
-        >
-          ;<h3 className="text-3xl text-center">Our Social Network</h3>
-          <ul className="mt-[16px] mx-auto flex gap-[16px]">
-            <Link
-              href={`tel:${+12136027030}`}
-              target="_blank"
-              className="flex gap-[8px] items-center"
-            >
-              <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
-                <Image src={"/phone.svg"} width={24} height={24} alt="" />
-              </div>
-            </Link>
+        {/* Social Media Links */}
+        {pathname === "/" && (
+          <div className="flex flex-col justify-center">
+            <h3 className="text-3xl text-center">Our Social Network</h3>
+            <ul className="mt-[16px] mx-auto flex gap-[16px]">
+              <Link
+                href={`tel:${+12136027030}`}
+                target="_blank"
+                className="flex gap-[8px] items-center"
+              >
+                <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
+                  <Image
+                    src={"/phone.svg"}
+                    width={24}
+                    height={24}
+                    alt="Phone"
+                  />
+                </div>
+              </Link>
 
-            <Link
-              href={
-                "https://www.instagram.com/quraninstitute.io?igsh=ZmJ2aGcxaHlzdjE0"
-              }
-              target="_blank"
-              className="flex gap-[8px] items-center"
-            >
-              <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
-                <Image src={"/instagram.svg"} width={24} height={24} alt="" />
-              </div>
-            </Link>
+              <Link
+                href={
+                  "https://www.instagram.com/quraninstitute.io?igsh=ZmJ2aGcxaHlzdjE0"
+                }
+                target="_blank"
+                className="flex gap-[8px] items-center"
+              >
+                <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
+                  <Image
+                    src={"/instagram.svg"}
+                    width={24}
+                    height={24}
+                    alt="Instagram"
+                  />
+                </div>
+              </Link>
 
-            <Link
-              href={"https://www.facebook.com/quraninstitute.io"}
-              target="_blank"
-              className="flex gap-[8px] items-center"
-            >
-              <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
-                <Image src={"/facebook.svg"} width={24} height={24} alt="" />
-              </div>
-            </Link>
-          </ul>
-        </div>
+              <Link
+                href={"https://www.facebook.com/quraninstitute.io"}
+                target="_blank"
+                className="flex gap-[8px] items-center"
+              >
+                <div className="icon w-[48px] h-[48px] rounded-full bg-background flex items-center justify-center">
+                  <Image
+                    src={"/facebook.svg"}
+                    width={24}
+                    height={24}
+                    alt="Facebook"
+                  />
+                </div>
+              </Link>
+            </ul>
+          </div>
+        )}
       </div>
     </section>
   );

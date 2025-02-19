@@ -32,12 +32,14 @@ const Testimonials = () => {
   return (
     <section
       className={`w-full p-[25px] md:p-[50px] ${
-        path === "/" ? "bg-[#fffae6]" : "bg-background"
+        path === "/" ? "bg-foreground text-background" : "bg-background"
       }`}
     >
       <div className="heading mt-[16px] flex flex-col gap-[8px] md:gap-0  md:flex-row items-start justify-between">
         <div>
-          <h2>Testimonials</h2>
+          <h2 className={`${path === "/" ? "text-background" : ""}`}>
+            Testimonials
+          </h2>
           <p>
             At Iqra Quran Institute, we provide a range of courses designed to
             cater to students of all ages and levels. Our goal is to ensure a{" "}
@@ -50,7 +52,9 @@ const Testimonials = () => {
         <div className="arrows flex items-center gap-[16px]">
           <button
             onClick={handlePrevious}
-            className="arrow w-[56px] h-[56px] rounded-full border border-foreground flex items-center justify-center"
+            className={`arrow w-[56px] h-[56px] rounded-full border ${
+              path == "/" ? "!bg-background" : "border-foreground"
+            } flex items-center justify-center`}
           >
             <Image
               className="rotate-180"
@@ -62,7 +66,9 @@ const Testimonials = () => {
           </button>
           <button
             onClick={handleNext}
-            className="arrow w-[56px] h-[56px] rounded-full border border-foreground flex items-center justify-center"
+            className={`arrow w-[56px] h-[56px] rounded-full border ${
+              path == "/" ? "!bg-background" : "border-foreground"
+            } flex items-center justify-center`}
           >
             <Image
               src={"/arrow.svg"}

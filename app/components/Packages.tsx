@@ -11,7 +11,11 @@ const Packages = () => {
       id="packages-section"
       className={`p-[25px] md:p-[50px]
         
-                 ${location === "/" ? "bg-background" : "bg-[#fffae6]"} 
+                 ${
+                   location === "/"
+                     ? "bg-background"
+                     : "bg-foreground text-background"
+                 } 
 ${location === "/packages" ? "min-h-screen !mb-[16px]" : ""} `}
     >
       <div
@@ -19,7 +23,7 @@ ${location === "/packages" ? "min-h-screen !mb-[16px]" : ""} `}
           location === "/packages" ? "mt-[72px]" : ""
         }`}
       >
-        <h2>Our Packages</h2>
+        <h2 className="!text-background">Our Packages</h2>
         <p>
           At Iqra Quran Institute, we offer flexible and affordable packages to
           suit your learning needs and schedule. Choose a plan that works best
@@ -40,6 +44,7 @@ ${location === "/packages" ? "min-h-screen !mb-[16px]" : ""} `}
                 label={p.label}
                 description={""}
                 features={p.features}
+                pricing={p.pricing}
               />
             ))
           : landingPackages.map((p) => (

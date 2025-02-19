@@ -13,7 +13,7 @@ import emailjs from "@emailjs/browser";
 import Select from "react-select";
 import countryList from "react-select-country-list";
 import { styles } from "../selectStyle";
-import { useRouter } from "next/router";
+import { useRouter } from "next/navigation";
 const Page = () => {
   const [email, setEmail] = useState("");
   const [name, setName] = useState("");
@@ -67,7 +67,7 @@ const Page = () => {
       );
   };
   return (
-    <main className="overflow-x-hidden">
+    <main className="overflow-x-hidden max-w-[1920px] mx-auto">
       <nav className="z-[50] w-full flex flex-col md:flex-row justify-center md:justify-between items-center bg-foreground h-[110px] md:h-[75px] px-[25px] md:px-[50px] fixed top-0 left-0">
         <div className="logo flex items-center gap-[8px] text-background font-melodrama font-[600] text-2xl">
           <Image src={"/logo.svg"} width={48} height={48} alt="logo"></Image>
@@ -96,7 +96,7 @@ const Page = () => {
             className="w-full h-full object-cover object-center"
           ></video>
         </div>
-        <div className="gradient-overlay absolute top-0 left-0 bg-gradient-to-r from-foreground via-foreground to-[#ffffff2f] w-full h-full"></div>
+        <div className="gradient-overlay absolute top-0 left-0 bg-gradient-to-r from-[#ffffff2f]  via-foreground to-foreground w-full h-full"></div>
         <div className="pattern w-full h-full bg-[url(/pattern.svg)] bg-contain bg-center top-0 left-0 absolute"></div>
 
         <div className="content absolute top-0 left-0 w-full h-full p-[25px] md:p-[50px] flex flex-col gap-[16px] md:gap-0 md:flex-row items-center justify-center md:justify-between">
@@ -127,7 +127,7 @@ const Page = () => {
             <form
               onSubmit={sendEmail}
               action=""
-              className="w-full max-w-[400px] 2xl:w-[600px] p-[16px] bg-white/60 rounded-lg flex flex-col gap-[16px]"
+              className="w-full max-w-[400px] 2xl:w-[600px] p-[16px] bg-white/80 rounded-lg flex flex-col gap-[16px]"
             >
               <h2 className="text-foreground text-2xl font-bold !mb-0 font-poppins hidden md:block">
                 Join Our Free Trial

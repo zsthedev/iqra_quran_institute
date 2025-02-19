@@ -10,7 +10,7 @@ import Contact from "../components/Contact";
 
 const page = () => {
   return (
-    <main>
+    <main className="max-w-[1920px] mx-auto">
       <section
         id="home-section"
         className="w-full md:min-h-screen bg-foreground text-background flex flex-col p-[25px] md:p-[50px]"

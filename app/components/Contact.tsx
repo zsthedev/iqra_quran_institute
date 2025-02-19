@@ -4,7 +4,7 @@ import emailjs from "@emailjs/browser";
 import toast from "react-hot-toast";
 import Link from "next/link";
 import Image from "next/image";
-import { useParams, usePathname, useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 
 const Contact = () => {
   const [email, setEmail] = useState("");
@@ -38,7 +38,7 @@ const Contact = () => {
         () => {
           toast.success("Message sent successfully");
           setLoading(false);
-          router.push("/thanks"); 
+          router.push("/thanks");
         },
         (err) => {
           toast.error(err.text);
@@ -113,7 +113,7 @@ const Contact = () => {
 
             <button
               disabled={loading}
-              className="!w-full primary_btn mt-[8px] disabled:opacity-70"
+              className="!w-full primary_btn mt-[8px] disabled:opacity-70 !bg-[#ffd73f]"
             >
               Submit
             </button>

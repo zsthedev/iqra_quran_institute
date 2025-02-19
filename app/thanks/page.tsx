@@ -6,7 +6,7 @@ import Link from "next/link";
 
 const Page = () => {
   return (
-    <section className="w-full h-screen bg-[#fffae6] flex items-center justify-center">
+    <section className="w-full h-screen bg-[#fffae6] flex items-center justify-center max-w-[1920px] mx-auto">
       <div className="thanks-container w-[400px] bg-white p-[16px] rounded-lg flex flex-col">
         <div>
           <Lottie animationData={thanks_animation} loop={true} />

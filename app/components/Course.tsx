@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import React from "react";
 
 type CourseProps = {
@@ -11,8 +12,13 @@ type CourseProps = {
 };
 
 const Course = ({ id, image, title, description }: CourseProps) => {
+  const path = usePathname();
   return (
-    <div className="w-full border border-foreground rounded-lg p-4 flex flex-col h-full">
+    <div
+      className={`w-full border rounded-lg p-4 flex flex-col h-full ${
+        path === "/" ? "border-background" : " border-foreground"
+      }`}
+    >
       <Image
         src={image}
         alt="Course Image"
@@ -27,7 +33,9 @@ const Course = ({ id, image, title, description }: CourseProps) => {
         <p className="text-sm lg:text-base line-clamp-6">{description}</p>
       </div>
       <Link
-        className="w-full bg-foreground text-white text-center p-3 rounded-md mt-auto"
+        className={`w-full ${
+          path === "/" ? "bg-background text-foreground" : "bg-foreground text-white"
+        }  text-center p-3 rounded-md mt-auto`}
         href={`/courses/${id}`}
       >
         Read More

@@ -3,10 +3,14 @@ import React, { useEffect } from "react";
 import Work from "./Work";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
+import { usePathname } from "next/navigation";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const Works = () => {
+  const pathname = usePathname();
+  const isRegisterPage = pathname === "/registert";
+
   useEffect(() => {
     const tl = gsap.timeline({
       scrollTrigger: {
@@ -25,7 +29,11 @@ const Works = () => {
   }, []);
 
   return (
-    <section className="w-full flex flex-col justify-center items-center work-section p-[25px] md:p-[50px] bg-[#fffae6]">
+    <section
+      className={`w-full flex flex-col justify-center items-center work-section p-[25px] md:p-[50px] ${
+        isRegisterPage ? "bg-foreground text-background" : ""
+      }`}
+    >
       <div className="heading text-center mt-4">
         <h2 className="text-4xl font-semibold">How it Works</h2>
         <p className="mt-2 text-sm md:text-base max-w-2xl">

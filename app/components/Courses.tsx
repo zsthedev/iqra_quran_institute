@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const Courses = () => {
   const location = usePathname();
-
+  const path = usePathname();
   const coursesRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -35,7 +35,9 @@ const Courses = () => {
     <section
       id="courses-section"
       className={`p-[25px] md:p-[50px] 
-         ${location === "/" ? "bg-[#fffae6]" : "bg-background"} 
+         ${
+           location === "/" ? "bg-foreground text-background" : "bg-background"
+         } 
 `}
     >
       <div
@@ -50,7 +52,9 @@ const Courses = () => {
           comprehensive and enriching learning experience tailored to your
           individual needs.
         </p>
-        <h2 className="text-4xl font-bold">Our Courses</h2>
+        <h2 className={`text-4xl font-bold ${path === "/" ? "text-background" : ""}`}>
+          Our Courses
+        </h2>
       </div>
 
       <div

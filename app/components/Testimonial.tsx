@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import React from "react";
 
 type TestimonialProps = {
@@ -9,8 +10,14 @@ type TestimonialProps = {
 };
 
 const Testimonial = ({ image, name, review, stars }: TestimonialProps) => {
+  const path = usePathname();
+
   return (
-    <div className="w-full border border-foreground rounded-md p-[16px] flex flex-col gap-[16px]">
+    <div
+      className={`w-full border ${
+        path === "/" ? "border-background" : "border-foreground"
+      } rounded-md p-[16px] flex flex-col gap-[16px]`}
+    >
       <div className="w-full flex gap-[8px] items-center">
         <Image
           src={image}
@@ -19,7 +26,7 @@ const Testimonial = ({ image, name, review, stars }: TestimonialProps) => {
           height={72}
           className="object-cover object-center border border-foreground rounded-full overflow-hidden w-[72px] h-[72px]"
         />
-        <p className="text-2xl font-melodrama font-[600] text-foreground">
+        <p className={`text-2xl font-melodrama font-[600] ${path == "/" ? "text-background" : "text-foreground"}`}>
           {name}
         </p>
       </div>

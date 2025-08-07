@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const Works = () => {
   const pathname = usePathname();
-  const isRegisterPage = pathname === "/registert";
+  const isRegisterPage = pathname === "/register";
 
   useEffect(() => {
     const tl = gsap.timeline({
@@ -31,11 +31,11 @@ const Works = () => {
   return (
     <section
       className={`w-full flex flex-col justify-center items-center work-section p-[25px] md:p-[50px] ${
-        isRegisterPage ? "bg-foreground text-background" : ""
+        isRegisterPage ? "!bg-foreground !text-background" : "!bg-background !text-foreground"
       }`}
     >
       <div className="heading text-center mt-4">
-        <h2 className="text-4xl font-semibold">How it Works</h2>
+        <h2 className="text-4xl font-semibold text-background">How it Works</h2>
         <p className="mt-2 text-sm md:text-base max-w-2xl">
           We make the process of learning the Holy Quran online simple and
           efficient. Follow these three easy steps to begin your journey with

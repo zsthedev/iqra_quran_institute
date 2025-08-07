@@ -15,7 +15,7 @@ const Testimonial = ({ image, name, review, stars }: TestimonialProps) => {
   return (
     <div
       className={`w-full border ${
-        path === "/" ? "border-background" : "border-foreground"
+        path === "/" ? "border-foreground" : "border-foreground"
       } rounded-md p-[16px] flex flex-col gap-[16px]`}
     >
       <div className="w-full flex gap-[8px] items-center">

@@ -16,7 +16,7 @@ const Course = ({ id, image, title, description }: CourseProps) => {
   return (
     <div
       className={`w-full border rounded-lg p-4 flex flex-col h-full ${
-        path === "/" ? "border-background" : " border-foreground"
+        path === "/" ? "border-foreground" : " border-foreground"
       }`}
     >
       <Image
@@ -33,8 +33,12 @@ const Course = ({ id, image, title, description }: CourseProps) => {
         <p className="text-sm lg:text-base line-clamp-6">{description}</p>
       </div>
       <Link
-        className={`w-full ${
-          path === "/" ? "bg-background text-foreground" : "bg-foreground text-white"
+        className={`w-full !mt-3 inline-block ${
+          path === "/register"
+            ? "hidden"
+            : path === "/"
+            ? "bg-foreground text-background"
+            : "bg-foreground text-white"
         }  text-center p-3 rounded-md mt-auto`}
         href={`/courses/${id}`}
       >

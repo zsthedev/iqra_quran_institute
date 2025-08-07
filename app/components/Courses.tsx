@@ -36,7 +36,7 @@ const Courses = () => {
       id="courses-section"
       className={`p-[25px] md:p-[50px] 
          ${
-           location === "/" ? "bg-foreground text-background" : "bg-background"
+           location === "/" ? "bg-background text-foreground" : "bg-background"
          } 
 `}
     >
@@ -52,7 +52,7 @@ const Courses = () => {
           comprehensive and enriching learning experience tailored to your
           individual needs.
         </p>
-        <h2 className={`text-4xl font-bold ${path === "/" ? "text-background" : ""}`}>
+        <h2 className={`text-4xl font-bold ${path === "/" ? "text-foreground" : ""}`}>
           Our Courses
         </h2>
       </div>

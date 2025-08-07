@@ -24,7 +24,7 @@ const Package = ({
   return (
     <div
       className={`w-full border ${
-        path === "/" ? "border-foreground" : "border-background"
+        path === "/" ? "border-background" : "border-background"
       } rounded-lg p-[16px] flex flex-col gap-[16px]`}
     >
       <div>
@@ -54,7 +54,7 @@ const Package = ({
         id={id}
         className={`primary_btn ${
           path === "/"
-            ? "!bg-foreground !text-background"
+            ? "!bg-background !text-foreground"
             : "!bg-background !text-foreground"
         } !w-full mt-[16px]`}
       >

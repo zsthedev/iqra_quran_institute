@@ -2,6 +2,7 @@
 import React, { useState, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { courses } from "../data";
@@ -14,6 +15,9 @@ const Navbar = () => {
   const buttonRef = useRef(null);
   const menuRef = useRef(null);
   const dropdownRef = useRef(null);
+
+  const pathname = usePathname();
+  const router = useRouter();
 
   useGSAP(() => {
     const tl = gsap.timeline();
@@ -58,6 +62,17 @@ const Navbar = () => {
     });
   };
 
+  const handleNavClick = (section) => {
+    const target = pathname === "/" ? `#${section}-section` : `/#${section}-section`;
+    router.push(target);
+    setIsMenuOpen(false); // Close menu on mobile
+  };
+
+  const handleCourseClick = (id) => {
+    router.push(`/courses/${id}`);
+    setIsDropdownOpen(false); // Close dropdown when a course is selected
+  };
+
   return (
     <nav className="w-full bg-foreground text-background px-6 md:px-12 py-4 flex items-center justify-between fixed top-0 left-0 z-20 shadow-md">
       <div ref={logoRef} className="hover:scale-105 transition-transform">
@@ -77,13 +92,13 @@ const Navbar = () => {
 
       <div className="hidden md:flex gap-8 text-sm font-medium">
         {["Home", "About", "Packages"].map((name, index) => (
-          <Link
+          <button
             key={index}
-            href={`#${name.toLowerCase()}-section`}
-            className="hover:text-gray-400 transition-colors duration-300"
+            onClick={() => handleNavClick(name.toLowerCase())}
+            className="hover:text-gray-400 transition-colors duration-300 focus:outline-none"
           >
             {name}
-          </Link>
+          </button>
         ))}
         <div className="relative">
           <button
@@ -97,14 +112,14 @@ const Navbar = () => {
               ref={dropdownRef}
               className="absolute left-0 mt-2 w-48 bg-background text-foreground shadow-lg rounded-lg overflow-hidden"
             >
-              {courses.map((c, index) => (
-                <Link
-                  key={index}
-                  href={`/courses/${c.id}`}
-                  className="block px-4 py-2 hover:bg-gray-200 transition-colors duration-300"
+              {courses.map((c) => (
+                <button
+                  key={c.id}
+                  onClick={() => handleCourseClick(c.id)}
+                  className="block w-full text-left px-4 py-2 hover:bg-gray-200 transition-colors duration-300"
                 >
                   {c.title}
-                </Link>
+                </button>
               ))}
             </div>
           )}
@@ -113,7 +128,7 @@ const Navbar = () => {
 
       <Link
         ref={buttonRef}
-        href="#contact-section"
+        href="/register"
         className="hidden md:inline-block px-5 py-2 bg-[#ffd73f] text-foreground rounded-lg hover:bg-[#ffd73f] transition-colors duration-300"
       >
         Free Trial
@@ -134,14 +149,13 @@ const Navbar = () => {
       >
         <div className="flex flex-col gap-4 text-sm font-medium">
           {["Home", "About", "Packages"].map((name, index) => (
-            <Link
+            <button
               key={index}
-              href={`#${name.toLowerCase()}-section`}
-              onClick={toggleMenu}
-              className="hover:text-gray-400 transition-colors duration-300"
+              onClick={() => handleNavClick(name.toLowerCase())}
+              className="hover:text-gray-400 transition-colors duration-300 text-left"
             >
               {name}
-            </Link>
+            </button>
           ))}
           <div>
             <button
@@ -152,14 +166,14 @@ const Navbar = () => {
             </button>
             {isDropdownOpen && (
               <div ref={dropdownRef} className="mt-2 pl-4">
-                {courses.map((c, index) => (
-                  <Link
-                    key={index}
-                    href={`/courses/${c.id}`}
-                    className="block px-4 py-2 hover:bg-gray-200 transition-colors duration-300"
+                {courses.map((c) => (
+                  <button
+                    key={c.id}
+                    onClick={() => handleCourseClick(c.id)}
+                    className="block w-full text-left px-4 py-2 hover:bg-gray-200 transition-colors duration-300"
                   >
                     {c.title}
-                  </Link>
+                  </button>
                 ))}
               </div>
             )}

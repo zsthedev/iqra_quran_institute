@@ -47,9 +47,14 @@ const AboutUs = () => {
   return (
     <div
       id="about-section"
-      className={`w-full  flex items-center p-[25px] md:p-[50px] ${
-        path === "/about" ? "min-h-screen mt-[72px]" : ""
-      }`}
+      className={`w-full  flex items-center p-[25px] md:p-[50px]
+        ${
+          path === "/"
+            ? "bg-foreground text-background"
+            : "bg-background text-foreground"
+        }
+        
+        ${path === "/about" ? "min-h-screen mt-[72px]" : ""}`}
       ref={sectionRef}
     >
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-[32px] w-full h-full items-center">
@@ -77,7 +82,7 @@ const AboutUs = () => {
           ref={contentRef}
         >
           <div className="heading">
-            <h2 className="mb-[16px] text-4xl font-bold">About Us</h2>
+            <h2 className={`${path == "/" ? "text-foreground" : "text-foreground"}`}>About Us</h2>
             <p className="text-sm lg:text-base leading-relaxed">
               Welcome to Iqran Quran Institute, a dedicated platform for
               teaching the Holy Quran online to students across the globe. Our

@@ -76,7 +76,7 @@ const Page = () => {
         <div className="numbers text-background flex items-center gap-[16px]">
           <div className="number flex items-center gap-[8px]">
             <Link
-              className="bg-yellow-50 text-foreground px-3 py-2 rounded-md flex items-center gap-[8px]"
+              className="bg-yellow-50 text-foreground px-3 py-2 rounded-md flex items-center gap-[8px] mt-2"
               href={"https://wa.me/+18186904685"}
             >
               <Image src={"/phone.svg"} alt="Phone" width={24} height={24} />
@@ -96,7 +96,7 @@ const Page = () => {
             className="w-full h-full object-cover object-center"
           ></video>
         </div>
-        <div className="gradient-overlay absolute top-0 left-0 bg-gradient-to-r from-[#ffffff2f]  via-foreground to-foreground w-full h-full"></div>
+        <div className="gradient-overlay absolute top-0 left-0 bg-gradient-to-r from-[#0e250d73]  via-foreground to-foreground w-full h-full"></div>
         <div className="pattern w-full h-full bg-[url(/pattern.svg)] bg-contain bg-center top-0 left-0 absolute"></div>
 
         <div className="content absolute top-0 left-0 w-full h-full p-[25px] md:p-[50px] flex flex-col gap-[16px] md:gap-0 md:flex-row items-center justify-center md:justify-between">
@@ -123,7 +123,7 @@ const Page = () => {
             </Link>
           </div>
 
-          <div className="w-full md:w-[49%] flex flex-col justify-center items-end">
+          <div className="w-full md:w-[49%] flex flex-col justify-center items-center md:items-end  mx-auto">
             <form
               onSubmit={sendEmail}
               action=""

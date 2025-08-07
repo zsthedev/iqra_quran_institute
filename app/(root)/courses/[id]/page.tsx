@@ -34,8 +34,14 @@ const Page = ({ params }: { params: { id: string } }) => {
 
       <div className="mt-10 grid md:grid-cols-2 gap-10">
         <div>
-          <h2 className="text-3xl font-semibold">About the Course</h2>
-          <p className="text-lg text-gray-700 mt-4">{course.description}</p>
+          <div>
+            <h2 className="text-3xl font-semibold">About the Course</h2>
+            {course.description.map((c, idx) => (
+              <p key={idx} className="text-lg text-gray-700 mt-4">
+                {c}
+              </p>
+            ))}
+          </div>
           <h3 className="text-2xl font-semibold mt-6">Age Recommendation:</h3>
           <p className="text-lg text-gray-700">{course.ageRecommendation}</p>
         </div>

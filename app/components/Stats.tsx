@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { usePathname } from "next/navigation";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -11,7 +12,7 @@ type StatsProps = {
 
 const Stats = ({ number, label }: StatsProps) => {
   const numberRef = useRef<HTMLParagraphElement>(null);
-
+  const path = usePathname();
   useEffect(() => {
     if (!numberRef.current) return;
 
@@ -30,9 +31,9 @@ const Stats = ({ number, label }: StatsProps) => {
         snap: { innerText: 1 },
         onUpdate: function () {
           if (numberRef.current) {
-            numberRef.current.innerText = Math.floor(
-              parseFloat(numberRef.current.innerText )
-            ).toString() + "+";
+            numberRef.current.innerText =
+              Math.floor(parseFloat(numberRef.current.innerText)).toString() +
+              "+";
           }
         },
       }
@@ -44,7 +45,11 @@ const Stats = ({ number, label }: StatsProps) => {
   }, [number]);
 
   return (
-    <div className="w-full border rounded-md border-foreground p-[8px] text-center h-[120px] xl:min-h-[200px] flex justify-center items-center flex-col">
+    <div
+      className={`w-full border rounded-md ${
+        path === "/" ? "border-background" : "border-foreground"
+      } p-[8px] text-center h-[120px] xl:min-h-[200px] flex justify-center items-center flex-col`}
+    >
       <p
         ref={numberRef}
         className="text-4xl xl:text-7xl font-melodrama font-[600]"

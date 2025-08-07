@@ -32,12 +32,12 @@ const Testimonials = () => {
   return (
     <section
       className={`w-full p-[25px] md:p-[50px] ${
-        path === "/" ? "bg-foreground text-background" : "bg-background"
+        path === "/" ? "bg-background text-foreground" : "bg-background"
       }`}
     >
       <div className="heading mt-[16px] flex flex-col gap-[8px] md:gap-0  md:flex-row items-start justify-between">
         <div>
-          <h2 className={`${path === "/" ? "text-background" : ""}`}>
+          <h2 className={`${path === "/" ? "text-foreground" : ""}`}>
             Testimonials
           </h2>
           <p>

@@ -1,6 +1,6 @@
 import Image from "next/image";
-import React from "react";
 import { usePathname } from "next/navigation";
+import React from "react";
 
 type WorkProps = {
   icon: string; // URL for the icon
@@ -9,25 +9,24 @@ type WorkProps = {
 };
 
 const Work = ({ icon, title, description }: WorkProps) => {
-  const pathname = usePathname();
-  const isRegisterPage = pathname === "/registert";
+  const path = usePathname();
 
   return (
     <div
-      className={`work w-full rounded-md border p-[16px] flex flex-col gap-[8px] ${
-        isRegisterPage
-          ? "border-background text-background"
-          : "border-foreground text-foreground"
-      }`}
+      className={`work w-full rounded-md border p-[16px] flex flex-col gap-[8px] `}
     >
-      <Image
-        src={icon}
-        alt=""
-        width={56}
-        height={56}
-        className="object-cover object-center w-[56px] h-[56px]"
-      />
-      <h2 className="text-3xl font-melodrama font-[500]">{title}</h2>
+      <div className="w-[56px] h-[56px] bg-background rounded-full flex items-center justify-center">
+        <Image
+          src={icon}
+          alt=""
+          width={24}
+          height={24}
+          className="object-cover object-center w-[42px] h-[42px]"
+        />
+      </div>
+      <h2 className={`${path ===  "/register" ? "text-background" : "text-foreground"} text-3xl font-melodrama font-[500] `}>
+        {title}
+      </h2>
       <p>{description}</p>
     </div>
   );

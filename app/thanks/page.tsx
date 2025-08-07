@@ -1,8 +1,14 @@
 "use client";
 import React from "react";
-import Lottie from "lottie-react";
-import thanks_animation from "../../public/thanks_animation.json";
+import dynamic from "next/dynamic"; // Import next/dynamic
 import Link from "next/link";
+
+// Dynamically import Lottie with SSR disabled
+const Lottie = dynamic(() => import("lottie-react"), {
+  ssr: false, // Disable server-side rendering
+});
+
+import thanks_animation from "../../public/thanks_animation.json";
 
 const Page = () => {
   return (
